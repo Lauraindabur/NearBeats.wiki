@@ -1,2 +1,2 @@
 
-![Vision Board- Team 2](https://github.com/user-attachments/assets/cb87efd0-5374-468b-937f-45ab0c87d5e8)
+![Vision Board- Team 2 (1)](https://github.com/user-attachments/assets/7ca79e48-5829-4a78-b4a8-d2d284976b48)
