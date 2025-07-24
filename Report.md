@@ -1,3 +1,5 @@
+** Week 1: **
+
 What work did you complete last week? 
  → We completed the team planning and project planning tasks. 
 
