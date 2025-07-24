@@ -1,9 +1,9 @@
-# **Team members:**
+# **Team members**
 
-Laura Indabur García
-Daniela Salazar Amaya (Scrum master)
-Juan Esteban Orrego
-Sahian Salomé Gutiérrez Ossa
+* Laura Indabur García
+* Daniela Salazar Amaya (Scrum master)
+* Juan Esteban Orrego
+* Sahian Salomé Gutiérrez Ossa
 
 # **Product Vision Board**
 
