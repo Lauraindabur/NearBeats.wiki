@@ -5,3 +5,26 @@
 ![Vision Board- Team 2 (1)](https://github.com/user-attachments/assets/7ca79e48-5829-4a78-b4a8-d2d284976b48)
 **Link:**
 https://miro.com/welcomeonboard/UWhxY2VtSHFDK0JNeGIyZkJabTBZL0pLR2Z6a2hEVjhsN2NCQUdTcFhDQ0lRblNQdEkwTkhhYWNodW0rTTA5ekZMaWhuU01qRjIzQTRYSGZFeWxjbGNCNkNmdmkwdlkvZ2habVhnV3R1T1JpSEY1djFuaC9pYnNWV0pDYmhRYnpBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=137430110175
+
+
+
+
+To like a song (S)
+To save a song to Favorites(S)  
+To create playlists (C)  
+To listen to music (M)  
+To view the artist's events (C)  
+To view the artist's social media links (C)  
+To view the artist's play count graph (S)  
+To view the artist's monthly listener count (C) 
+To log in (S)   10.To follow an artist (C)  
+To recommend a random song (M)  
+To share songs or playlists (C)  
+To notify about new releases from followed artists (C)  
+To filter recommendations by genre, release year, or emotion (S)  
+To view a song’s release date (C)  
+To access the search bar (M)
+To access the Favorites and playlists library (C)  
+To upload songs (M)
+To register as an artist or listener (S)  
+To view the most listened-to artist ranking by genre (C) 21.To view the artist's songs (S) 22.To view the artist's followers (C)
