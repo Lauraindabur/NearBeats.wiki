@@ -1,9 +1,23 @@
-# **Team members**
 
-* Laura Indabur García
-* Daniela Salazar Amaya (Scrum master)
-* Juan Esteban Orrego
-* Sahian Salomé Gutiérrez Ossa
+<div align="center">
+
+[![Team members](https://readme-typing-svg.demolab.com?font=Dancing+Script&size=30&pause=1000&center=true&vCenter=true&width=435&lines=Team+members)](https://git.io/typing-svg)
+
+
+**Daniela Salazar Amaya**  
+_Scrum master_
+
+**Laura Indabur García**  
+_Developer_
+
+**Sahian Salomé Gutiérrez Ossa**  
+_Developer_
+
+**Juan Esteban Orrego Gomez**  
+_Developer_
+
+</div>
+
 
 # **Product Vision Board**
 
