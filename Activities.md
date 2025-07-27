@@ -1,7 +1,7 @@
 
 <div align="center">
 
-[![Team members](https://readme-typing-svg.demolab.com?font=Dancing+Script&size=30&pause=1000&center=true&vCenter=true&width=435&lines=Team+members)](https://git.io/typing-svg)
+# **Team members 👥**
 
 
 **Daniela Salazar Amaya**  
@@ -16,16 +16,18 @@ _Developer_
 **Juan Esteban Orrego Gomez**  
 _Developer_
 
-</div>
 
 
-# **Product Vision Board**
+
+# **🧭Product Vision Board**
 
 ![Vision Board- Team 2 (1)](https://github.com/user-attachments/assets/7ca79e48-5829-4a78-b4a8-d2d284976b48)
 **Link:**
 https://miro.com/welcomeonboard/UWhxY2VtSHFDK0JNeGIyZkJabTBZL0pLR2Z6a2hEVjhsN2NCQUdTcFhDQ0lRblNQdEkwTkhhYWNodW0rTTA5ekZMaWhuU01qRjIzQTRYSGZFeWxjbGNCNkNmdmkwdlkvZ2habVhnV3R1T1JpSEY1djFuaC9pYnNWV0pDYmhRYnpBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=137430110175
 
-# **Requirements priorization MoSCoW**
+
+<div align="center">
+# **📌Requirements priorization MoSCoW**
 
 
 1. To like a song (S)  
@@ -50,3 +52,5 @@ https://miro.com/welcomeonboard/UWhxY2VtSHFDK0JNeGIyZkJabTBZL0pLR2Z6a2hEVjhsN2NC
 20. To view the most listened-to artist ranking by genre (C)
 21.To view the artist's songs (S)
 22.To view the artist's followers (C)
+
+</div>
