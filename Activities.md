@@ -26,7 +26,7 @@ _Developer_
 https://miro.com/welcomeonboard/UWhxY2VtSHFDK0JNeGIyZkJabTBZL0pLR2Z6a2hEVjhsN2NCQUdTcFhDQ0lRblNQdEkwTkhhYWNodW0rTTA5ekZMaWhuU01qRjIzQTRYSGZFeWxjbGNCNkNmdmkwdlkvZ2habVhnV3R1T1JpSEY1djFuaC9pYnNWV0pDYmhRYnpBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=137430110175
 
 
-<div align="center">
+
 # **📌Requirements priorization MoSCoW**
 
 
