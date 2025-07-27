@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# **Team members 👥**
+# **👥 Team members**
 
 
 **Daniela Salazar Amaya**  
