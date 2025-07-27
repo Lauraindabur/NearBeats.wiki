@@ -1,6 +1,5 @@
 # **Week 1**
 
-## Sprint 0
 What work did you complete last week? 
  → We completed the team planning and project planning tasks. 
 
