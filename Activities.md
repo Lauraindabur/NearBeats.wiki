@@ -66,6 +66,7 @@ https://miro.com/welcomeonboard/UWhxY2VtSHFDK0JNeGIyZkJabTBZL0pLR2Z6a2hEVjhsN2NC
 19. To register as an artist or listener (S)  
 20. To view the most listened-to artist ranking by genre (C)
 21.To view the artist's songs (S)
+
 22.To view the artist's followers (C)
 
 </div>
