@@ -1,11 +1,45 @@
 # **Week 1**
 
-What work did you complete last week? 
- → We completed the team planning and project planning tasks. 
+**Sahian Salome Gutierrez**
 
-Are you facing any problems or issues? 
- → No, we have not faced any issues. 
+What work did you complete last week?
+I specified the requirements from 12 to 17 using a semi-structured format, and together we defined the business goals. I also organized the Wiki and README in the GitHub repository.
 
-What have you planned for this week? 
- → This week, we plan to finish the Product Vision, the requirements specification, and explore how to implement them using Python and Django.
+Are you facing any problems or issues?
+We faced some difficulties defining the business goals because we didn’t have a clear format to guide us. However, after applying the SMART criteria, the process became clearer.
 
+What have you planned for this week?
+I plan to work on the issues that will be defined during our weekly class and make progress on the first deliverable in collaboration with my team.
+
+**Daniela Salazar**
+
+What work did you complete last week?
+I rewrote functionalities 1 to 5 as requirements, uploaded the Project section in GitHub, and prioritized the requirements.
+
+What have you planned for this week?
+This week, I plan to start working on the Deliverable 1 template and distribute its items to my teammates.
+
+Are you facing any problems or issues?
+We had some difficulties prioritizing the requirements and defining our business goals because we didn’t know how to measure them. However, through research and with the help of our teacher and AIs, we were able to solve those issues.
+
+**Laura Indabur**
+
+What work did you complete last week?
+I reviewed how the requirements were written and applied this format to requirements 18 to 22.
+
+Are you facing any problems or issues?
+No.
+
+What have you planned for this week?
+I plan to review the documentation and information about the tools to be used in the project.
+
+**Juan Esteban Orrego**
+
+What work did you complete last week?
+I specified the requirements from the 6th to the 11th and helped define the business goals.
+
+Are you facing any problems or issues?
+Just some minor issues, nothing that couldn’t be fixed.
+
+What have you planned for this week?
+I plan to analyze the first deliverable template in depth.
