@@ -101,7 +101,7 @@ https://miro.com/welcomeonboard/UWhxY2VtSHFDK0JNeGIyZkJabTBZL0pLR2Z6a2hEVjhsN2NC
 
 
 
-| Type     | Code | Requisito |
+| Type     | Code |Requirements |
 |----------|--------|-----------|
 | Shall    | R-04   | The NearBeats system’s main module shall provide the user with the ability to listen to a song within 1 second. |
 | Shall    | R-11   | If the user clicks the "Generate" button on the main module, then the NearBeats system shall display a random song filtered by genre, emotion, release date, or no filter, within 3 seconds. |
@@ -129,7 +129,7 @@ https://miro.com/welcomeonboard/UWhxY2VtSHFDK0JNeGIyZkJabTBZL0pLR2Z6a2hEVjhsN2NC
 
 
 
-| Sprint   | Requisitos asignados                            |
+| Sprint   | Assigned requirements                   |
 |----------|--------------------------------------------------|
 | Sprint 1 | R-04 <br> R-11 <br> R-16 <br> R-19 <br> R-09    <br>R-14  <br>R-18                      |
 
