@@ -99,6 +99,9 @@ https://miro.com/welcomeonboard/UWhxY2VtSHFDK0JNeGIyZkJabTBZL0pLR2Z6a2hEVjhsN2NC
 
 # **✅Requirements Specification**
 
+| Sprint   | Assigned requirements                   |
+|----------|--------------------------------------------------|
+| Sprint 1 | R-04 <br> R-11 <br> R-16 <br> R-19 <br> R-09    <br>R-14  <br>R-18                      |
 
 
 | Type     | Code |Requirements |
@@ -129,9 +132,7 @@ https://miro.com/welcomeonboard/UWhxY2VtSHFDK0JNeGIyZkJabTBZL0pLR2Z6a2hEVjhsN2NC
 
 
 
-| Sprint   | Assigned requirements                   |
-|----------|--------------------------------------------------|
-| Sprint 1 | R-04 <br> R-11 <br> R-16 <br> R-19 <br> R-09    <br>R-14  <br>R-18                      |
+
 
 
 
