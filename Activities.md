@@ -53,7 +53,8 @@ https://miro.com/welcomeonboard/UWhxY2VtSHFDK0JNeGIyZkJabTBZL0pLR2Z6a2hEVjhsN2NC
 6. To view the artist's social media links (C)  
 7. To view the artist's play count graph (S)  
 8. To view the artist's monthly listener count (C)  
-9. To log in (S)  
+9. To log in (S)
+  
 10.To follow an artist (C)  
 11. To recommend a random song (M)  
 12. To share songs or playlists (C)  
