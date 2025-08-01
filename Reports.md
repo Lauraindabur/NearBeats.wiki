@@ -1,5 +1,15 @@
 # **Week 1**
 
+What work did you complete last week?
+→ We completed the team planning and project planning tasks.
+
+Are you facing any problems or issues?
+→ No, we have not faced any issues.
+
+What have you planned for this week?
+→ This week, we plan to finish the Product Vision, the requirements specification, and explore how to implement them using Python and Django.
+
+# **Week 2**
 **Date**: 28/07/25
 
 **Sahian Salome Gutierrez**
@@ -45,3 +55,6 @@ Just some minor issues, nothing that couldn’t be fixed.
 
 What have you planned for this week?
 I plan to analyze the first deliverable template in depth.
+
+
+
