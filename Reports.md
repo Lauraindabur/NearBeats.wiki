@@ -63,9 +63,13 @@ I plan to analyze the first deliverable template in depth.
 **Daniela Salazar**
 
 What work did you complete last week?
+
 → We corrected some errors that our teacher had pointed out.
+
 → I used Django and GitHub for the first time (I had never used commands like pull, push, etc.).
+
 → I assigned each member the requirements they should implement in this sprint.
+
 → We designed the user interface in Figma.
 
 Are you facing any problems or issues?
