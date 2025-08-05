@@ -99,6 +99,19 @@ View top artist rankings by genre.
 
 <br></br>
 
+<div align="center">
+
+## ***2. References***
+
+</div>
+ lo del punto 2
+
+<div align="center">
+
+## ***3. Specific requirements***
+
+</div>
+
 ### ***3.3 Logical database requirements***
 
 DB-01 – The database must store user roles (artist or listener) in the User entity, since certain functionalities (uploading music, viewing play count graph) are exclusive to artists (related to R-07, R-18, R-19). 
@@ -116,5 +129,11 @@ DB-06 – The database must store Playlist information in a one-to-many relation
 DB-07 – The database must store Follow relationships as a many-to-many relationship between Users, since listeners can follow multiple artists and artists can have many followers (related to R-10, R-22). 
   
 DB-08 – The database must store Notifications linked to followed artists and new releases, allowing the system to alert users when a followed artist publishes a new song (related to R-13). 
+
+<div align="center">
+
+## ***4. Video***
+
+</div>
 
  
