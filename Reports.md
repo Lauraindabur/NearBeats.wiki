@@ -78,4 +78,14 @@ No, I haven’t had any problems this week.
 What have you planned for this week?
 I will answer my assigned points from Delivery 1 and implement Requirement 11.
 
+**Juan Esteban Orrego**
 
+What work did you complete last week?
+
+→ I learned how to use git and Django, because i had never used neither before.
+
+Are you facing any problems or issues?
+No, i did not had any problems.
+
+What have you planned for this week?
+I will answer the point i have assigned from the first delivery and implement the requirement 19.
