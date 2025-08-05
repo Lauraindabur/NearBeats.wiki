@@ -56,5 +56,22 @@ Just some minor issues, nothing that couldn’t be fixed.
 What have you planned for this week?
 I plan to analyze the first deliverable template in depth.
 
+# **Week 3**
+
+**Date**: 04/08/25
+
+**Daniela Salazar**
+
+What work did you complete last week?
+→ We corrected some errors that our teacher had pointed out.
+→ I used Django and GitHub for the first time (I had never used commands like pull, push, etc.).
+→ I assigned each member the requirements they should implement in this sprint.
+→ We designed the user interface in Figma.
+
+Are you facing any problems or issues?
+No, I haven’t had any problems this week.
+
+What have you planned for this week?
+I will answer my assigned points from Delivery 1 and implement Requirement 11.
 
 
