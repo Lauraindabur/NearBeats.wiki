@@ -98,6 +98,50 @@ Follow artists.
 View top artist rankings by genre.
 
 <br></br>
+### ***1.4 Limitations***
+**a) Regulatory policies**
+
+Although NearBeats is an academic project with no commercial purpose, it functions like a web platform that allows users to explore and play a catalog of songs, as well as access information about specific artists. In a real-world context, this type of system would be subject to regulatory frameworks such as Law 23 of 1982, Law 44 of 1993, and Andean Decision 351 of 1993, which protect the moral and economic rights of authors, performers, and producers. Therefore, any use, distribution, or reproduction of the content must comply with these legal frameworks.
+
+**b) Hardware limitations**
+
+The system may have limitations depending on the capabilities of the client device and server. Factors such as processing speed and server stability can impact the overall performance of the application.
+
+**c) Interfaces to other applications**
+
+Currently, NearBeats does not integrate with external applications. All necessary functionality is contained within the same server and local system.
+
+**d) Parallel operation**
+
+NearBeats has been designed to allow concurrent access by multiple users, both for browsing and database queries, ensuring stable performance in moderate simultaneous use environments.
+
+**e) Audit functions**
+
+In order to facilitate traceability and analysis of user behavior, an audit layer is included that records key actions such as plays, searches, and follows. These records allow for the interpretation of usage trends, artist activity, and engagement with content.
+
+**) Control functions**
+
+The system has basic administrative control functions, although with limitations. Currently, there is no detailed system of permissions or advanced roles, which restricts the ability to specifically control the actions of different types of users within the platform.
+
+**g) Signal handshake protocols**
+
+Although there are no physical handshakes, the system performs processes similar to internal validation when playing a song. The server verifies the existence of the file, user permissions, and availability. Failures in this synchronization can cause playback errors or loss of status.
+
+**h) Quality requirements**
+
+NearBeats seeks to ensure compatibility, usability, and efficiency. However, limitations may arise on devices with low resources or incompatible browsers. These situations may slightly affect the user experience, but without compromising core functionality.
+
+**i) Criticality of the application**
+
+The critical value of NearBeats lies in its purpose of offering emerging artists a reliable and consistent platform for sharing their music. This highlights the need for a stable, available system with minimal disruption to ensure continuous exposure.
+
+**J)Safety and security considerations**
+
+By being hosted locally and without connection to external services, NearBeats minimizes the risk of cyber attacks. However, this architecture limits the implementation of advanced security mechanisms available through cloud integrations.
+
+**k) Physical/mental considerations
+
+The NearBeats interface has been designed with accessibility in mind, prioritizing simple and adaptable navigation. This aims to facilitate use by people with physical or cognitive disabilities, promoting an inclusive experience for all users.
 
 <div align="center">
 
