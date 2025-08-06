@@ -135,11 +135,11 @@ NearBeats seeks to ensure compatibility, usability, and efficiency. However, lim
 
 The critical value of NearBeats lies in its purpose of offering emerging artists a reliable and consistent platform for sharing their music. This highlights the need for a stable, available system with minimal disruption to ensure continuous exposure.
 
-**J)Safety and security considerations**
+**j)Safety and security considerations**
 
 By being hosted locally and without connection to external services, NearBeats minimizes the risk of cyber attacks. However, this architecture limits the implementation of advanced security mechanisms available through cloud integrations.
 
-**k) Physical/mental considerations
+**k) Physical/mental considerations**
 
 The NearBeats interface has been designed with accessibility in mind, prioritizing simple and adaptable navigation. This aims to facilitate use by people with physical or cognitive disabilities, promoting an inclusive experience for all users.
 
