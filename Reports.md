@@ -97,7 +97,9 @@ What work did you complete last week?
 → I tried platforms like Git and Django along with Bootstrap, which we are going to use in our project.
 
 Are you facing any problems or issues?
+
 →I had some problems in some points of delivery 1 because I was not clear about what had to be completed in some fields.
 
 What have you planned for this week?
+
 →I have planned to implement requirements 14 and 16, along with the assigned delivery points.
