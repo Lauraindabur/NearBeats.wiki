@@ -135,7 +135,7 @@ NearBeats seeks to ensure compatibility, usability, and efficiency. However, lim
 
 The critical value of NearBeats lies in its purpose of offering emerging artists a reliable and consistent platform for sharing their music. This highlights the need for a stable, available system with minimal disruption to ensure continuous exposure.
 
-**j)Safety and security considerations**
+**j) Safety and security considerations**
 
 By being hosted locally and without connection to external services, NearBeats minimizes the risk of cyber attacks. However, this architecture limits the implementation of advanced security mechanisms available through cloud integrations.
 
@@ -148,9 +148,30 @@ The NearBeats interface has been designed with accessibility in mind, prioritizi
 ## ***2. References***
 
 </div>
- lo del punto 2
 
+**Supporting or background information that can help the readers of the SRS**
+
+Um das NearBeats-System zu entwickeln, wurden Dokumente herangezogen, die das Problem der Sichtbarkeit und Positionierung in der Musikindustrie belegen und kontextualisieren:
+
+•    UK Intellectual Property Office. (2023). Der Einfluss algorithmisch gesteuerter Empfehlungssysteme auf den Musikkonsum und die Musikproduktion: Eine Literaturübersicht. GOV.UK. https://www.gov.uk/government/publications/research-into-the-impact-of-streaming-services-algorithms-on-music-consumption/the-impact-of-algorithmically-driven-recommendation-systems-on-music-consumption-and-production-a-literature-review
+•    Flórez Román, D. (2022). Digitale Plattformen und ihre Funktion für neue urbane Künstler. Repositorio UNIMINUTO. https://repository.uniminuto.edu/items/553f65f2-ef47-4adb-a3c9-edf1b49233e5
 <div align="center">
+
+Additionally, according to data from Chartmetric, almost 99% of artists registered on that platform remain in the Undiscovered or Developing categories. Only 0.1% reach Mainstream or Superstar levels. This scenario confirms the need for alternatives that promote new talent.
+
+**A description of the problems to be solved by the software**
+
+NearBeats seeks to solve three main problems:
+•    The low visibility of emerging artists on traditional platforms.
+
+•    The lack of access to clear statistics on their musical performance.
+
+•    The difficulty audiences have in discovering new genres or independent talent.
+
+**Special packaging instructions**
+
+There are no special packaging instructions for the code or media associated with the system. These items are not considered part of the functional requirements.
+
 
 ## ***3. Specific requirements***
 
