@@ -172,6 +172,7 @@ NearBeats seeks to solve three main problems:
 
 There are no special packaging instructions for the code or media associated with the system. These items are not considered part of the functional requirements.
 
+<div align="center">
 
 ## ***3. Specific requirements***
 
@@ -179,24 +180,20 @@ There are no special packaging instructions for the code or media associated wit
 
 ### ***3.3 Logical database requirements***
 
-DB-01 – The database must store user roles (artist or listener) in the User entity, since certain functionalities (uploading music, viewing play count graph) are exclusive to artists (related to R-07, R-18, R-19). 
+| Code     | Database Requirement |
+|--------|----------------------|
+| **DB-01**| The database must store user roles (artist or listener) in the User entity, since certain functionalities (uploading music, viewing play count graph) are exclusive to artists (related to R-07, R-18, R-19). |
+| **DB-02** | The database must allow one artist to upload many songs, and a song can also belong to multiple artists, creating a many-to-many relationship. (related to R-18, R-21). |
+| **DB-03** | The database must store Likes in a many-to-many relationship between Users and Songs, since a user can like multiple songs and each song can be liked by multiple users (related to R-01). |
+| **DB-04**  | The database must store Filters (genre, emotion, release date) as attributes of the Song entity, since they are essential for search and recommendation functionalities (related to R-11, R-14, R-16). |
+| **DB-05**  | The database must store PlayCounts as a one-to-one relationship with Songs, allowing the system to track and display the number of times each song is played (related to R-07, R-20). |
+| **DB-06**  | The database must store Playlist information in a one-to-many relationship with Users, since a user can create multiple playlists (related to R-03, R-23). |
+| **DB-07**  | The database must store Follow relationships as a many-to-many relationship between Users, since listeners can follow multiple artists and artists can have many followers (related to R-10, R-22). |
+| **DB-08** | The database must store Notifications linked to followed artists and new releases, allowing the system to alert users when a followed artist publishes a new song (related to R-13). |
 
-DB-02 – The database must allow one artist to upload many songs, and a song can also belong to multiple artists, creating a many-to-many relationship. (related to R-18, R-21). 
-
-DB-03 – The database must store Likes in a many-to-many relationship between Users and Songs, since a user can like multiple songs and each song can be liked by multiple users (related to R-01). 
-
-DB-04 – The database must store Filters (genre, emotion, release date) as attributes of the Song entity, since they are essential for search and recommendation functionalities (related to R-11, R-14, R-16). 
-
-DB-05 – The database must store PlayCounts as a one-to-one relationship with Songs, allowing the system to track and display the number of times each song is played (related to R-07, R-20). 
-
-DB-06 – The database must store Playlist information in a one-to-many relationship with Users, since a user can create multiple playlists (related to R-03, R-23). 
-
-DB-07 – The database must store Follow relationships as a many-to-many relationship between Users, since listeners can follow multiple artists and artists can have many followers (related to R-10, R-22). 
-  
-DB-08 – The database must store Notifications linked to followed artists and new releases, allowing the system to alert users when a followed artist publishes a new song (related to R-13). 
 
 <br></br>
-# 3.4 Constraints
+### ***3.4 Constraints***
 
 | Code  | Constraint |
 |-------|------------|
