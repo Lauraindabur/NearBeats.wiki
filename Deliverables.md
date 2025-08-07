@@ -195,6 +195,22 @@ DB-07 – The database must store Follow relationships as a many-to-many relatio
   
 DB-08 – The database must store Notifications linked to followed artists and new releases, allowing the system to alert users when a followed artist publishes a new song (related to R-13). 
 
+<br></br>
+# 3.4 Constraints
+
+| Code  | Constraint |
+|-------|------------|
+| **DC-01** | The system shall be developed using Django (Python) and run on Python 3.12. |
+| **DC-02** | The database shall use SQLite in development and PostgreSQL in production. |
+| **DC-03** | The system shall only accept MP3 files up to 15 MB for music uploads. |
+| **DC-04** | CSRF protection shall be enabled across all forms in the platform. |
+| **DC-05** | Only open-source packages from PyPI shall be allowed unless approved. |
+| **DC-06** | The frontend shall be responsive and work on mobile, desktop, and tablet browsers. |
+| **DC-07** | The application shall operate offline locally for development, with optional cloud deployment. |
+| **DC-08** | The system shall be licensed under MIT for open reuse and collaboration. |
+| **DC-09** | User access to features shall be limited based on role (artist or listener). |
+| **DC-10** | Songs uploaded to the platform shall be limited to samples or original content to comply with copyright laws. |
+
 <div align="center">
 
 ## ***4. Video***
