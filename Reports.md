@@ -103,3 +103,16 @@ Are you facing any problems or issues?
 What have you planned for this week?
 
 →I have planned to implement requirements 14 and 16, along with the assigned delivery points.
+
+**Sahian Salome Gutierrez**
+
+What work did you complete last week?
+
+→ Last week, we made corrections to our assignments based on the professor's feedback. I also learned more about using Django and Git.
+
+Are you facing any problems or issues?
+I have not had any problems.
+
+What have you planned for this week?
+
+My plan is to complete requirements 4 and 18, and to finish my assigned points for deliverable 1.
