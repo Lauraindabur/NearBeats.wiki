@@ -119,7 +119,7 @@ NearBeats has been designed to allow concurrent access by multiple users, both f
 
 In order to facilitate traceability and analysis of user behavior, an audit layer is included that records key actions such as plays, searches, and follows. These records allow for the interpretation of usage trends, artist activity, and engagement with content.
 
-**) Control functions**
+**f) Control functions**
 
 The system has basic administrative control functions, although with limitations. Currently, there is no detailed system of permissions or advanced roles, which restricts the ability to specifically control the actions of different types of users within the platform.
 
@@ -162,6 +162,7 @@ Additionally, according to data from Chartmetric, almost 99% of artists register
 **A description of the problems to be solved by the software**
 
 NearBeats seeks to solve three main problems:
+
 →The low visibility of emerging artists on traditional platforms.
 
 →The lack of access to clear statistics on their musical performance.
