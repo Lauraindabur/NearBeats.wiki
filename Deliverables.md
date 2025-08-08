@@ -153,10 +153,14 @@ The NearBeats interface has been designed with accessibility in mind, prioritizi
 
 To build the NearBeats system, documents that validate and contextualize the problem of visibility and positioning in the music industry were taken into account:
 
-→UK Intellectual Property Office. (2023). The impact of algorithmically driven recommendation systems on music consumption and production: A literature review. GOV.UK. https://www.gov.uk/government/publications/research-into-the-impact-of-streaming-services-algorithms-on-music-consumption/the-impact-of-algorithmically-driven-recommendation-systems-on-music-consumption-and-production-a-literature-review
+→UK Intellectual Property Office. (2023). The impact of algorithmically driven recommendation systems on music consumption and production: A literature review. GOV.UK. 
+https://www.gov.uk/government/publications/research-into-the-impact-of-streaming-services-algorithms-on-music-consumption/the-impact-of-algorithmically-driven-recommendation-systems-on-music-consumption-and-production-a-literature-review
 
-→Flórez Román, D. (2022). Digital platforms and their role in new urban artists. UNIMINUTO Repository. https://repository.uniminuto.edu/items/553f65f2-ef47-4adb-a3c9-edf1b49233e5
+→Flórez Román, D. (2022). Digital platforms and their role in new urban artists. UNIMINUTO Repository.
+https://repository.uniminuto.edu/items/553f65f2-ef47-4adb-a3c9-edf1b49233e5
 
+→ Worldwide Independent Network (WIN). (2023). Independent labels drive artists’ digital success according to Latin American Independent Music Observatory report. 
+https://winformusic.org/independent-labels-drive-artists-digital-success-according-to-latin-american-independent-music-observatory-report/ 
 Additionally, according to data from Chartmetric, almost 99% of artists registered on that platform remain in the Undiscovered or Developing categories. Only 0.1% reach Mainstream or Superstar levels. This scenario confirms the need for alternatives that promote new talent.
 
 **A description of the problems to be solved by the software**
