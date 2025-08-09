@@ -115,7 +115,7 @@ https://miro.com/welcomeonboard/UWhxY2VtSHFDK0JNeGIyZkJabTBZL0pLR2Z6a2hEVjhsN2NC
 | Should   | R-01 | If the user is logged in, then the NearBeats system’s main module should provide the user with the ability to like a song, indicating appreciation for the song, within 2 seconds. |
 |          | R-02 | If the user is logged in, then the NearBeats system’s main module should provide the user with the ability to save a song in Favorites within 2 seconds. |
 |          | R-07 | If the artist is logged in then, the NearBeats system main module should provide the artist with the ability to see the music play count graph within 4 seconds. |
-|          | R-09 | While the user is not logged in, the NearBeats main system module should provide the user with the option to log in within 4 seconds. |
+|          | R-09 | While the user is not logged in, the NearBeats main system module should provide the user with the ability to log in within 4 seconds. |
 |          | R-14 | If the user applies a filter through the NearBeats search bar, then the recommendation engine should update the list of recommended songs based on the selected genre, release year, or emotion within 3 seconds. |
 |          | R-18 | If the user is an artist, then the system should provide the user with the ability to upload songs if and only if the file is in mp3 Format, within 10 seconds. |
 |          | R-19 | The NearBeats system should provide the user with the ability to create an account as an artist or listener by entering email, name, password and a role, within 10 seconds. |
