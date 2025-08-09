@@ -111,7 +111,7 @@ https://miro.com/welcomeonboard/UWhxY2VtSHFDK0JNeGIyZkJabTBZL0pLR2Z6a2hEVjhsN2NC
 |----------|------|--------------|
 | Shall    | R-04 | The NearBeats system’s main module shall provide the user with the ability to listen to a song within 1 second. |
 |          | R-11 | If the user clicks the "Generate" button on the main module, then the NearBeats system shall display a random song filtered by genre, emotion, release date, or no filter, within 3 seconds. |
-|          | R-16 | The NearBeats search bar shall allow the user to search for songs using title, artist, or genre as keywords, within 3 seconds. |
+|          | R-16 |The NearBeats search bar shall provide the user with the ability to search for songs from title, artist or genre as keywords within 3 seconds.|
 | Should   | R-01 | If the user is logged in, then the NearBeats system’s main module should provide the user with the ability to like a song, indicating appreciation for the song, within 2 seconds. |
 |          | R-02 | If the user is logged in, then the NearBeats system’s main module should provide the user with the ability to save a song in Favorites within 2 seconds. |
 |          | R-07 | If the artist is logged in then, the NearBeats system main module should provide the artist with the ability to see the music play count graph within 4 seconds. |
