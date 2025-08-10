@@ -151,12 +151,12 @@ The NearBeats interface has been designed with accessibility in mind, prioritizi
 
 **Input/Output**
 
-## Inputs
+**Input**
 1. Search for songs with or without filters such as artist, emotion, or genre  
 2. Play a song or a playlist  
 3. Upload music files (only for artists)  
 
-## Outputs
+**Outputs**
 
 - List of search results  
 - Audio playback  
