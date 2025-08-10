@@ -174,6 +174,13 @@ NearBeats seeks to solve three main problems:
 →The difficulty audiences have in discovering new genres or independent talent.
 
 **Special packaging instructions**
+| Technology           | Brief Description                                                                                          |
+|----------------------|-----------------------------------------------------------------------------------------------------------|
+| Django               | A Python web framework that enables rapid and secure web application development. Includes ORM, admin interface, and template support. |
+| Django Database      | The database system managed by Django’s ORM, allowing easy interaction with relational databases like SQLite, PostgreSQL, or MySQL. |
+| Bootstrap            | A CSS and JS library for building responsive and modern user interfaces with pre-built components and styles. |
+| JavaScript           | A programming language that adds interactivity and dynamic behavior to web pages, running in the browser. |
+| CSS                  | A stylesheet language used to define the visual presentation of HTML documents, including colors, fonts, sizes, and layouts. |
 
 There are no special packaging instructions for the code or media associated with the system. These items are not considered part of the functional requirements.
 
