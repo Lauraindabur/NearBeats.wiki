@@ -98,6 +98,20 @@ Follow artists.
 View top artist rankings by genre.
 
 <br></br>
+
+### ***1.3. User characteristics***
+
+NearBeats’ target group is composed of two main types of users: 
+
+**1. Emerging Local Artists**
+ Individuals who produce music and are originally from Medellín. No specific level of formal education is required. These users are expected to have basic knowledge of how to create a profile on a website and upload audio files in MP3 format, so if their original files are in a different format, they should know how to convert them to MP3 before uploading. 
+
+
+**2. Listeners **
+ Users interested in discovering new artists. They are expected to have a general understanding of how to interact with a music streaming platform, such as the concepts of playlists, libraries, etc. However, the intuitive design of our website will further simplify this interaction to ensure accessibility for all users. 
+
+<br></br>
+
 ### ***1.4 Limitations***
 **a) Regulatory policies**
 
@@ -206,6 +220,18 @@ There are no special packaging instructions for the code or media associated wit
 ## ***3. Specific requirements***
 
 </div>
+
+### ***3.2 Usability requirements***
+
+| Code     | Database Requirement |
+|--------|----------------------|
+| **UR-01**| The system should display a pop-up message after the user performs actions such as adding a song to a playlist (Favorites or user-created) or sharing one, confirming the action was successfully completed, within 2 seconds. |
+| **UR-02** | The system should display a welcome message each time the user logs in, within 2 seconds. |
+| **UR-03** | The system could display a personalized greeting (e.g., “Hello, David”) in the main module while the user is logged in, to reinforce session awareness and personalization. |
+| **UR-04**  | The system shall maintain visual consistency in design elements (such as buttons, search bars, menus, and color scheme) across all modules to support user expectations and interaction patterns. |
+| **UR-05**  | The system should supply an intuitive and simple navigation structure that follows a logical layout, aligned with common models used in current streaming platforms. |
+
+<br></br>
 
 ### ***3.3 Logical database requirements***
 
