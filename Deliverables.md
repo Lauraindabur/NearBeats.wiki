@@ -151,7 +151,7 @@ The NearBeats interface has been designed with accessibility in mind, prioritizi
 
 **Input/Output**
 
-##Inputs
+## Inputs
 1. Search for songs with or without filters such as artist, emotion, or genre  
 2. Play a song or a playlist  
 3. Upload music files (only for artists)  
@@ -162,10 +162,9 @@ The NearBeats interface has been designed with accessibility in mind, prioritizi
 - Audio playback  
 - Statistics of their songs and performance  (For Musicians)
 
----
-
 Users interact by searching for music, applying filters, and playing songs or playlists. Artists can upload their music files. The platform responds by displaying search results and streaming audio to users, while providing musicians with detailed statistics about their songs' performance.
 
+---
 
 **Supporting or background information that can help the readers of the SRS**
 
