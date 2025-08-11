@@ -113,6 +113,34 @@ What work did you complete last week?
 Are you facing any problems or issues?
 I have not had any problems.
 
+
 What have you planned for this week?
 
+
 My plan is to complete requirements 4 and 18, and to finish my assigned points for deliverable 1.
+
+
+# **Week 4 (Sprint review)**
+
+
+**What should we start doing (process improvements)?**
+
+- We should stop leaving small development tasks without someone assigned to them, as this can create confusion.
+
+**What should we continue to do (best practices)?**
+
+- Keep working on separate branches for each feature or task.
+
+- Maintain the practice of not modifying someone else’s code unless it’s strictly necessary.
+
+- Continue having our weekly meetings at the usual time.
+
+- Keep doing team-wide code reviews before integrating changes into the main branch.
+
+- Continue reporting our progress and informing the team when updated files need to be downloaded.
+
+**What should we stop doing (process problems and bottlenecks)?**
+
+- Stop making overly large commits.
+
+- Stop uploading unnecessary files (temporary files, binaries) by ensuring they are added to .gitignore.
