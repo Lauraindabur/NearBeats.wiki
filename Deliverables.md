@@ -310,7 +310,7 @@ There are no special packaging instructions for the code or media associated wit
 | 🏠 Home       | [Go](Home) |
 | 📌 Activities | [Go](Activities) |
 | 📦 Deliverables | [Go](Deliverables) |
-| 📑 Reports   | [Week 1](Reports/Week-1) • [Week 2](Reports/Week-2) • [Week 3](Reports/Week-3) |
+| 📑 Reports   | [Week 1](Reports/Week-1) • [Week 2](Reports/Week-2) • [Week 3](Reports/Week-3) • [Sprint review](Reports/Week-4) |
 
 [Backlog](https://github.com/users/Lauraindabur/projects/3)
 </div>
