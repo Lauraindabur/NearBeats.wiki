@@ -301,8 +301,8 @@ There are no special packaging instructions for the code or media associated wit
 
 </div>
 
-
- ##  **Project management**
+<div align="center">
+ ##  **5. Project management**
 
 | 📂 Section    | 📄 Pages |
 |--------------|---------|
@@ -312,3 +312,4 @@ There are no special packaging instructions for the code or media associated wit
 | 📑 Reports   | [Week 1](Reports/Week-1) • [Week 2](Reports/Week-2) • [Week 3](Reports/Week-3) |
 
 [Backlog](https://github.com/users/Lauraindabur/projects/3)
+</div>
