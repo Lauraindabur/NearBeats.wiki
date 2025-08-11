@@ -270,5 +270,19 @@ There are no special packaging instructions for the code or media associated wit
 -https://youtu.be/WWYncwVdlwE
 
 </div>
+<div align="center">
 
- 
+## ***4. Video***
+
+</div>
+
+ ##  **Project management**
+
+| 📂 Section    | 📄 Pages |
+|--------------|---------|
+| 🏠 Home       | [Go](Home) |
+| 📌 Activities | [Go](Activities) |
+| 📦 Deliverables | [Go](Deliverables) |
+| 📑 Reports   | [Week 1](Reports/Week-1) • [Week 2](Reports/Week-2) • [Week 3](Reports/Week-3) |
+
+[Backlog](https://github.com/users/Lauraindabur/projects/3)
