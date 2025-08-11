@@ -300,11 +300,7 @@ There are no special packaging instructions for the code or media associated wit
 -https://youtu.be/WWYncwVdlwE
 
 </div>
-<div align="center">
 
-## ***4. Video***
-
-</div>
 
  ##  **Project management**
 
