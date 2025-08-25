@@ -1,4 +1,5 @@
 # **Week 1**
+**Date**: 21/07/25
 
 What work did you complete last week?
 → We completed the team planning and project planning tasks.
@@ -57,7 +58,6 @@ What have you planned for this week?
 I plan to analyze the first deliverable template in depth.
 
 # **Week 3**
-
 **Date**: 04/08/25
 
 **Daniela Salazar**
