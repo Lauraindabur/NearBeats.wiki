@@ -165,6 +165,22 @@ No, I haven’t had any problems this week.
 
 To apply the recommendations our teacher gave us regarding the project (interface, efficient data upload, clear user messages, etc.).
 
+
+Laura Indabur García
+
+**What work did you complete last week?**
+
+I finished adjusting some details of suggestions that we should make due to delivery 1
+
+**Are you facing any problems or issues?**
+
+We have had no problems so far
+
+**What have you planned for this week?**
+
+I have planned to review what needs to be done for delivery 2
+
+
 ## **Week 2**
 Date: 27/08/25
 
@@ -181,3 +197,17 @@ No, I haven't faced any problem.
 **What have you planned for this week?**
 
 This week, I plan to implement one of the requirements assigned to me, specifically R-21.
+
+Laura Indabur García
+
+**What work did you complete last week?**
+
+I updated my repository branches to start with the new requirements.
+
+**Are you facing any problems or issues?**
+
+We have had no problems so far
+
+**What have you planned for this week?**
+
+I plan to make a mockup of the requirements to be developed and start working on them.
