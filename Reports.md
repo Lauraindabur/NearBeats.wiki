@@ -199,6 +199,21 @@ No, I haven’t encountered any issues.
 This week, I plan to apply the improvements suggested in the first delivery and start working on Sprint 2.
 
 
+**Juan Esteban Orrego**
+
+**What work did you complete last week?**
+
+I started making some adjustements in the log in/ sign in template.
+
+**Are you facing any problems or issues?**
+
+No, i haven't run into any issues.
+
+**What have you planned for this week?**
+
+This week i have planned to assign the tasks for the second sprint.
+
+
 ## **Week 2**
 Date: 27/08/25
 
@@ -245,3 +260,18 @@ No, I haven’t encountered any issues.
 **What have you planned for this week?**
 
 This week, I plan to finish my assigned requirements and make progress on the deliverable.
+
+
+**Juan Esteban Orrego**
+
+**What work did you complete last week?**
+
+I as the scrum master for this sprint assigned the tasks in the back log.
+
+**Are you facing any problems or issues?**
+
+No, i have not faced any issues.
+
+**What have you planned for this week?**
+
+I have planned to start working on my assigned requirements.
