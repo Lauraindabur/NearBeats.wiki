@@ -144,3 +144,40 @@ My plan is to complete requirements 4 and 18, and to finish my assigned points f
 - Stop making overly large commits.
 
 - Stop uploading unnecessary files (temporary files, binaries) by ensuring they are added to .gitignore.
+
+<hr>
+# **Sprint 2**
+
+## **Week 1**
+Date: 20/08/25
+
+Daniela Salazar Amaya
+
+**What work did you complete last week?**
+
+As a team, we conducted the sprint review and reported it in our GitHub repository. 
+
+**Are you facing any problems or issues?**
+
+No, I haven’t had any problems this week.
+
+**What have you planned for this week?**
+
+To apply the recommendations our teacher gave us regarding the project (interface, efficient data upload, clear user messages, etc.).
+
+## **Week 2**
+Date: 27/08/25
+
+Daniela Salazar Amaya
+
+**What work did you complete last week?**
+
+I corrected some interface design inconsistencies across our apps/modules.
+
+**Are you facing any problems or issues?**
+
+No, I haven't faced any problem.
+
+**What have you planned for this week?**
+
+This week, I plan to implement one of the requirements assigned to me, specifically R-21.
