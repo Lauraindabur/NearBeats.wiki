@@ -133,6 +133,18 @@ https://miro.com/welcomeonboard/UWhxY2VtSHFDK0JNeGIyZkJabTBZL0pLR2Z6a2hEVjhsN2NC
 |          | R-22 | The NearBeats system could provide the artist and listeners with the ability to view the artist’s followers within 2 seconds. |
 |          | R-23 | If the user clicks the share button on a playlist, then the NearBeats system could generate a private shareable link to that playlist if and only if the user is logged in, within 2 seconds. |
 
+<hr>
+# **Scrum 2**
+
+## **Modelo de datos**
+<img width="766" height="527" alt="sketch_nearbeats-2025-08-28_20-01" src="https://github.com/user-attachments/assets/b768a03c-2684-4816-87cd-b6f7d64ba959" />
+
+## **Modelo de componentes**
+<img width="1198" height="543" alt="image" src="https://github.com/user-attachments/assets/8458031f-5d95-4d58-89c2-6c6da520d695" />
+
+## **Modelo de despliegue**
+<img width="1121" height="546" alt="image" src="https://github.com/user-attachments/assets/3f91b61c-0fd6-4af8-a8f2-6e3fec39236f" />
+
 
 
 
