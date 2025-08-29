@@ -103,7 +103,8 @@ https://miro.com/welcomeonboard/UWhxY2VtSHFDK0JNeGIyZkJabTBZL0pLR2Z6a2hEVjhsN2NC
 
 | Sprint   | Assigned requirements                   |
 |----------|--------------------------------------------------|
-| Sprint 1 | R-04 <br> R-11 <br> R-16 <br> R-19 <br> R-09    <br>R-14  <br>R-18                      |
+| Sprint 1 | R-04 <br> R-11 <br> R-16 <br> R-19 <br> R-09    <br>R-14  <br>R-18|
+| Sprint 2 | R-01 <br> R-12 <br> R-22 <br> R-10 <br> R-08    <br>R-07  <br>R-20 <br> R-21 <br> R-02|
 
 
 
