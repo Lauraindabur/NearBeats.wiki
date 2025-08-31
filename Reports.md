@@ -1,6 +1,11 @@
+<br>
+
+# **Weekly meetings**
+<br>
+
 # **Sprint 1**
 
-## **Week 1**
+## **🌙 Week 1**
 **Date**: 21/07/25
 
 What work did you complete last week?
@@ -12,10 +17,12 @@ Are you facing any problems or issues?
 What have you planned for this week?
 → This week, we plan to finish the Product Vision, the requirements specification, and explore how to implement them using Python and Django.
 
-## **Week 2**
+<br>
+
+## **🌙 Week 2**
 **Date**: 28/07/25
 
-**Sahian Salome Gutierrez**
+**✦ Sahian Salome Gutierrez**
 
 What work did you complete last week?
 I specified the requirements from 12 to 17 using a semi-structured format, and together we defined the business goals. I also organized the Wiki and README in the GitHub repository.
@@ -26,7 +33,10 @@ We faced some difficulties defining the business goals because we didn’t have 
 What have you planned for this week?
 I plan to work on the issues that will be defined during our weekly class and make progress on the first deliverable in collaboration with my team.
 
-**Daniela Salazar**
+<hr>
+
+
+**✦ Daniela Salazar**
 
 What work did you complete last week?
 I rewrote functionalities 1 to 5 as requirements, uploaded the Project section in GitHub, and prioritized the requirements.
@@ -37,7 +47,9 @@ This week, I plan to start working on the Deliverable 1 template and distribute 
 Are you facing any problems or issues?
 We had some difficulties prioritizing the requirements and defining our business goals because we didn’t know how to measure them. However, through research and with the help of our teacher and AIs, we were able to solve those issues.
 
-**Laura Indabur**
+<hr>
+
+**✦ Laura Indabur**
 
 What work did you complete last week?
 I reviewed how the requirements were written and applied this format to requirements 18 to 22.
@@ -48,7 +60,9 @@ No.
 What have you planned for this week?
 I plan to review the documentation and information about the tools to be used in the project.
 
-**Juan Esteban Orrego**
+<hr>
+
+**✦ Juan Esteban Orrego**
 
 What work did you complete last week?
 I specified the requirements from the 6th to the 11th and helped define the business goals.
@@ -59,10 +73,12 @@ Just some minor issues, nothing that couldn’t be fixed.
 What have you planned for this week?
 I plan to analyze the first deliverable template in depth.
 
-## **Week 3**
+<br>
+
+## **🌙 Week 3**
 **Date**: 04/08/25
 
-**Daniela Salazar**
+**✦Daniela Salazar**
 
 What work did you complete last week?
 
@@ -80,7 +96,9 @@ No, I haven’t had any problems this week.
 What have you planned for this week?
 I will answer my assigned points from Delivery 1 and implement Requirement 11.
 
-**Juan Esteban Orrego**
+<hr>
+
+**✦ Juan Esteban Orrego**
 
 What work did you complete last week?
 
@@ -92,7 +110,9 @@ No, i did not had any problems.
 What have you planned for this week?
 I will answer the point i have assigned from the first delivery and implement the requirement 19.
 
-**Laura Indabur García**
+<hr>
+
+**✦ Laura Indabur García**
 
 What work did you complete last week?
 
@@ -106,7 +126,9 @@ What have you planned for this week?
 
 →I have planned to implement requirements 14 and 16, along with the assigned delivery points.
 
-**Sahian Salome Gutierrez**
+<hr>
+
+**✦ Sahian Salome Gutierrez**
 
 What work did you complete last week?
 
@@ -117,12 +139,180 @@ I have not had any problems.
 
 
 What have you planned for this week?
-
-
 My plan is to complete requirements 4 and 18, and to finish my assigned points for deliverable 1.
 
+<br>
 
-## **Week 4 (Sprint review)**
+## **🌙 Week 4**
+Date: 11/08/25
+
+
+**✦ Sahian Salome Gutierrez**
+
+**What work did you complete last week?**
+
+Last week, I completed my assigned points for Deliverable 1
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+
+This week, I will continue working on advancing the web application requirements.
+
+<hr>
+<br>
+<br>
+
+# **Sprint 2**
+
+## **🌙 Week 5**
+Date: 20/08/25
+
+**✦ Daniela Salazar Amaya**
+
+**What work did you complete last week?**
+
+As a team, we conducted the sprint review and reported it in our GitHub repository. 
+
+**Are you facing any problems or issues?**
+
+No, I haven’t had any problems this week.
+
+**What have you planned for this week?**
+
+To apply the recommendations our teacher gave us regarding the project (interface, efficient data upload, clear user messages, etc.).
+
+<hr>
+
+
+**✦ Laura Indabur García**
+
+**What work did you complete last week?**
+
+I finished adjusting some details of suggestions that we should make due to delivery 1
+
+**Are you facing any problems or issues?**
+
+We have had no problems so far
+
+**What have you planned for this week?**
+
+I have planned to review what needs to be done for delivery 2
+
+<hr>
+
+**✦ Sahian Salome Gutierrez**
+
+**What work did you complete last week?**
+
+Last week, I completed the assigned requirements and implemented the corresponding improvements to the project.
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+
+This week, I plan to apply the improvements suggested in the first delivery and start working on Sprint 2.
+
+<hr>
+
+
+**✦ Juan Esteban Orrego**
+
+**What work did you complete last week?**
+
+I started making some adjustements in the log in/ sign in template.
+
+**Are you facing any problems or issues?**
+
+No, i haven't run into any issues.
+
+**What have you planned for this week?**
+
+This week i have planned to assign the tasks for the second sprint.
+
+<br>
+
+## **🌙 Week 6**
+Date: 27/08/25
+
+**✦ Daniela Salazar Amaya**
+
+**What work did you complete last week?**
+
+I corrected some interface design inconsistencies across our apps/modules.
+
+**Are you facing any problems or issues?**
+
+No, I haven't faced any problem.
+
+**What have you planned for this week?**
+
+This week, I plan to implement one of the requirements assigned to me, specifically R-21.
+
+<hr>
+
+
+**✦ Laura Indabur García**
+
+**What work did you complete last week?**
+
+I updated my repository branches to start with the new requirements.
+
+**Are you facing any problems or issues?**
+
+We have had no problems so far
+
+**What have you planned for this week?**
+
+I plan to make a mockup of the requirements to be developed and start working on them.
+
+<hr>
+
+
+**✦ Sahian Salome Gutierrez**
+
+**What work did you complete last week?**
+
+Last week, I started developing my assigned requirements, taking into account the recommendations given.
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+
+This week, I plan to finish my assigned requirements and make progress on the deliverable.
+
+<hr>
+
+
+**✦ Juan Esteban Orrego**
+
+**What work did you complete last week?**
+
+I as the scrum master for this sprint assigned the tasks in the back log.
+
+**Are you facing any problems or issues?**
+
+No, i have not faced any issues.
+
+**What have you planned for this week?**
+
+I have planned to start working on my assigned requirements.
+
+
+
+<br>
+
+# **Retrospective**
+
+# **Sprint 1**
+
+## **Restrospective 1**
 
 
 **What should we start doing (process improvements)?**
@@ -148,130 +338,3 @@ My plan is to complete requirements 4 and 18, and to finish my assigned points f
 - Stop uploading unnecessary files (temporary files, binaries) by ensuring they are added to .gitignore.
 
 <hr>
-
-# **Sprint 2**
-
-## **Week 5**
-Date: 20/08/25
-
-**Daniela Salazar Amaya**
-
-**What work did you complete last week?**
-
-As a team, we conducted the sprint review and reported it in our GitHub repository. 
-
-**Are you facing any problems or issues?**
-
-No, I haven’t had any problems this week.
-
-**What have you planned for this week?**
-
-To apply the recommendations our teacher gave us regarding the project (interface, efficient data upload, clear user messages, etc.).
-
-
-**Laura Indabur García**
-
-**What work did you complete last week?**
-
-I finished adjusting some details of suggestions that we should make due to delivery 1
-
-**Are you facing any problems or issues?**
-
-We have had no problems so far
-
-**What have you planned for this week?**
-
-I have planned to review what needs to be done for delivery 2
-
-
-**Sahian Salome Gutierrez**
-
-**What work did you complete last week?**
-
-Last week, I completed the assigned requirements and implemented the corresponding improvements to the project.
-
-**Are you facing any problems or issues?**
-
-No, I haven’t encountered any issues.
-
-**What have you planned for this week?**
-
-This week, I plan to apply the improvements suggested in the first delivery and start working on Sprint 2.
-
-
-**Juan Esteban Orrego**
-
-**What work did you complete last week?**
-
-I started making some adjustements in the log in/ sign in template.
-
-**Are you facing any problems or issues?**
-
-No, i haven't run into any issues.
-
-**What have you planned for this week?**
-
-This week i have planned to assign the tasks for the second sprint.
-
-
-## **Week 6**
-Date: 27/08/25
-
-**Daniela Salazar Amaya**
-
-**What work did you complete last week?**
-
-I corrected some interface design inconsistencies across our apps/modules.
-
-**Are you facing any problems or issues?**
-
-No, I haven't faced any problem.
-
-**What have you planned for this week?**
-
-This week, I plan to implement one of the requirements assigned to me, specifically R-21.
-
-
-**Laura Indabur García**
-
-**What work did you complete last week?**
-
-I updated my repository branches to start with the new requirements.
-
-**Are you facing any problems or issues?**
-
-We have had no problems so far
-
-**What have you planned for this week?**
-
-I plan to make a mockup of the requirements to be developed and start working on them.
-
-
-**Sahian Salome Gutierrez**
-
-**What work did you complete last week?**
-
-Last week, I started developing my assigned requirements, taking into account the recommendations given.
-
-**Are you facing any problems or issues?**
-
-No, I haven’t encountered any issues.
-
-**What have you planned for this week?**
-
-This week, I plan to finish my assigned requirements and make progress on the deliverable.
-
-
-**Juan Esteban Orrego**
-
-**What work did you complete last week?**
-
-I as the scrum master for this sprint assigned the tasks in the back log.
-
-**Are you facing any problems or issues?**
-
-No, i have not faced any issues.
-
-**What have you planned for this week?**
-
-I have planned to start working on my assigned requirements.
