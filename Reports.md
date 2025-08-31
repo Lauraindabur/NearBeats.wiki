@@ -151,7 +151,7 @@ My plan is to complete requirements 4 and 18, and to finish my assigned points f
 
 # **Sprint 2**
 
-## **Week 1**
+## **Week 5**
 Date: 20/08/25
 
 **Daniela Salazar Amaya**
@@ -214,7 +214,7 @@ No, i haven't run into any issues.
 This week i have planned to assign the tasks for the second sprint.
 
 
-## **Week 2**
+## **Week 6**
 Date: 27/08/25
 
 **Daniela Salazar Amaya**
