@@ -6,7 +6,7 @@
 # **Sprint 1**
 
 ## **🌙 Week 1**
-> ### 🗓 **Date: 21/07/2025**
+> 🗓 **Date: 21/07/2025**
 <br>
 
 What work did you complete last week?
@@ -21,7 +21,7 @@ What have you planned for this week?
 <br>
 
 ## **🌙 Week 2**
-> ### 🗓 **Date: 28/07/2025**
+> 🗓 **Date: 28/07/2025**
 <br>
 
 **✦ Sahian Salome Gutierrez**
@@ -78,7 +78,7 @@ I plan to analyze the first deliverable template in depth.
 <br>
 
 ## **🌙 Week 3**
-> ### 🗓 **Date: 04/08/2025**
+>  🗓 **Date: 04/08/2025**
 <br>
 
 **✦Daniela Salazar**
@@ -147,7 +147,7 @@ My plan is to complete requirements 4 and 18, and to finish my assigned points f
 <br>
 
 ## **🌙 Week 4**
-> ### 🗓 **Date: 11/08/2025**
+>  🗓 **Date: 11/08/2025**
 <br>
 
 
@@ -172,7 +172,7 @@ This week, I will continue working on advancing the web application requirements
 # **Sprint 2**
 
 ## **🌙 Week 5**
-> ### 🗓 **Date: 20/08/2025**
+> 🗓 **Date: 20/08/2025**
 <br>
 
 **✦ Daniela Salazar Amaya**
@@ -242,7 +242,7 @@ This week i have planned to assign the tasks for the second sprint.
 <br>
 
 ## **🌙 Week 6**
-> ### 🗓 **Date: 27/08/2025**
+>  🗓 **Date: 27/08/2025**
 <br>
 
 **✦ Daniela Salazar Amaya**
@@ -320,7 +320,7 @@ I have planned to start working on my assigned requirements.
 # **Sprint 1**
 
 ## **Restrospective 1**
-> ### 🗓 **Date: 14/08/2025**
+> 🗓 **Date: 14/08/2025**
 <br>
 
 
