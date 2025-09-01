@@ -310,9 +310,26 @@ No, i have not faced any issues.
 
 I have planned to start working on my assigned requirements.
 
-
-
+## **🌙 Week 7**
+> 🗓 **Date: 01/09/2025**
 <br>
+
+
+**✦ **
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # **🔄 Retrospective**
 <br>
