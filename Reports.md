@@ -314,19 +314,19 @@ I have planned to start working on my assigned requirements.
 > 🗓 **Date: 01/09/2025**
 <br>
 
+**✦ Daniela Salazar Amaya**
 
-**✦ **
+**What work did you complete last week?**
 
+Last week, I stared implementing R-21
 
+**Are you facing any problems or issues?**
 
+No, I haven’t encountered any issues.
 
+**What have you planned for this week?**
 
-
-
-
-
-
-
+This week, I plan to improve some things in R-21 and begin implementing R-20. I'll also complete my assigned points for Delivery 2.
 
 
 
