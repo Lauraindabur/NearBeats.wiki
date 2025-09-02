@@ -151,19 +151,29 @@ My plan is to complete requirements 4 and 18, and to finish my assigned points f
 <br>
 
 
-**✦ Sahian Salome Gutierrez**
 
-**What work did you complete last week?**
+**What should we start doing (process improvements)?**
 
-Last week, I completed my assigned points for Deliverable 1
+- We should stop leaving small development tasks without someone assigned to them, as this can create confusion.
 
-**Are you facing any problems or issues?**
+**What should we continue to do (best practices)?**
 
-No, I haven’t encountered any issues.
+- Keep working on separate branches for each feature or task.
 
-**What have you planned for this week?**
+- Maintain the practice of not modifying someone else’s code unless it’s strictly necessary.
 
-This week, I will continue working on advancing the web application requirements.
+- Continue having our weekly meetings at the usual time.
+
+- Keep doing team-wide code reviews before integrating changes into the main branch.
+
+- Continue reporting our progress and informing the team when updated files need to be downloaded.
+
+**What should we stop doing (process problems and bottlenecks)?**
+
+- Stop making overly large commits.
+
+- Stop uploading unnecessary files (temporary files, binaries) by ensuring they are added to .gitignore.
+
 
 <hr>
 <br>
@@ -329,7 +339,28 @@ No, I haven’t encountered any issues.
 This week, I plan to improve some things in R-21 and begin implementing R-20. I'll also complete my assigned points for Delivery 2.
 
 
+<hr>
 
+**✦ Sahian Salome Gutierrez**
+
+**What work did you complete last week?**
+
+Implemented requirement R-01 (like songs) and R-02 (save songs to favorites).
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+
+Improve upload_songs to allow uploading a list of songs.
+Separate library into a standalone app.
+
+
+
+
+<hr>
+<br>
 
 # **🔄 Retrospective**
 <br>
