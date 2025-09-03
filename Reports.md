@@ -357,6 +357,22 @@ Improve upload_songs to allow uploading a list of songs.
 Separate library into a standalone app.
 
 
+<hr>
+
+**✦ Juan Esteban Orrego**
+
+**What work did you complete last week?**
+
+I did the Deployment Diagram.
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+
+I have planned to implement the requirements R-12 (Share songs) , R-22 (View artist's followers) and R-10 (Follow an artist).
+
 
 
 <hr>
