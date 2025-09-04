@@ -331,6 +331,13 @@ There are no special packaging instructions for the code or media associated wit
 <div align="center">
 
 ## ***2. Mock-ups***
+<img width="724" height="495" alt="image" src="https://github.com/user-attachments/assets/86c6479e-7549-40db-80bd-1f2cf3053858" />
+
+<img width="727" height="487" alt="image" src="https://github.com/user-attachments/assets/9608580f-279d-4e94-a705-2c82a490dda7" />
+
+<img width="724" height="537" alt="image" src="https://github.com/user-attachments/assets/c2b8ca03-504e-4a73-b4f0-7c98625bdbbd" />
+
+<img width="722" height="525" alt="image" src="https://github.com/user-attachments/assets/32219409-8ff6-475a-9808-3b811c985eb2" />
 
 </div>
 
