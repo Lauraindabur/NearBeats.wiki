@@ -314,3 +314,31 @@ There are no special packaging instructions for the code or media associated wit
 
 [Backlog](https://github.com/users/Lauraindabur/projects/3)
 </div>
+
+
+
+<div align="center">
+
+## **🌟 Deliverable 2**
+***
+## ***1. Archutecture % Data***
+
+</div>
+
+### ***1.1 Deployment Diagram***
+
+### ***1.2 Component Diagram***
+
+### ***1.3 Data Model***
+
+<div align="center">
+
+## ***1. Mock-ups***
+
+</div>
+
+<div align="center">
+
+## ***3. Video***
+
+</div>
