@@ -314,9 +314,6 @@ There are no special packaging instructions for the code or media associated wit
 
 [Backlog](https://github.com/users/Lauraindabur/projects/3)
 </div>
-
-
-
 <div align="center">
 
 ## **🌟 Deliverable 2**
@@ -333,7 +330,7 @@ There are no special packaging instructions for the code or media associated wit
 
 <div align="center">
 
-## ***1. Mock-ups***
+## ***2. Mock-ups***
 
 </div>
 
@@ -342,3 +339,7 @@ There are no special packaging instructions for the code or media associated wit
 ## ***3. Video***
 
 </div>
+
+
+
+
