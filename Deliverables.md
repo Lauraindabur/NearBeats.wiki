@@ -330,7 +330,21 @@ There are no special packaging instructions for the code or media associated wit
 
 <div align="center">
 
-## ***2. Mock-ups***
+## ***2. Mock-ups del Sprint 2***
+
+**R-20 -> En modulo main**
+
+<img width="730" height="477" alt="image" src="https://github.com/user-attachments/assets/475103d8-7289-4152-8258-b7c85ac17d0f" />
+
+**R-21 -> En modulo Artist**
+
+<img width="682" height="468" alt="image" src="https://github.com/user-attachments/assets/be29f4f3-e22c-4ff4-9860-2544606f866f" />
+
+<img width="541" height="270" alt="image" src="https://github.com/user-attachments/assets/c5bb9b40-f737-4141-8dd5-c22cbd5524b6" />
+
+
+
+
 <img width="724" height="495" alt="image" src="https://github.com/user-attachments/assets/86c6479e-7549-40db-80bd-1f2cf3053858" />
 
 <img width="727" height="487" alt="image" src="https://github.com/user-attachments/assets/9608580f-279d-4e94-a705-2c82a490dda7" />
