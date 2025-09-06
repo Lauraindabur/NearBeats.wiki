@@ -323,6 +323,7 @@ There are no special packaging instructions for the code or media associated wit
 </div>
 
 ### ***1.1 Deployment Diagram***
+![Sin título](https://github.com/user-attachments/assets/8adb60b4-6844-4e69-bd22-8a1b8fbca829)
 
 ### ***1.2 Component Diagram***
 
