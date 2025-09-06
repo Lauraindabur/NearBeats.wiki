@@ -376,6 +376,23 @@ I have planned to implement the requirements R-12 (Share songs) , R-22 (View art
 
 
 <hr>
+
+**✦ Laura Indabur García**
+
+**What work did you complete last week?**
+
+I implemented requirement 7, finished the 19th and started the component diagram
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+
+I plan to implement adding more artist profiles to the databases and improve the design of the requirements.
+
+
+
 <br>
 
 # **🔄 Retrospective**
