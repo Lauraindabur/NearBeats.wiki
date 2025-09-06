@@ -335,6 +335,7 @@ There are no special packaging instructions for the code or media associated wit
 </div>
 
 **R-20 The NearBeats system could provide artists and listeners with the ability to view the most listened-to artist ranking by genre, within 2 seconds.**
+
 Modulo: Main
 
 1.
@@ -350,6 +351,7 @@ Modulo: Main
 <img width="730" height="477" alt="image" src="https://github.com/user-attachments/assets/475103d8-7289-4152-8258-b7c85ac17d0f" />
 
 **R-21 The NearBeats system should provide the user with the ability to view the list of songs of a selected artist, in their profile, within 2 seconds.**
+
 Modulo: Artist
 
 1.
