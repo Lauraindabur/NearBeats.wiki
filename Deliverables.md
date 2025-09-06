@@ -332,28 +332,38 @@ There are no special packaging instructions for the code or media associated wit
 
 ## ***2. Mock-ups del Sprint 2***
 
-**R-20 -> En modulo main**
+</div>
 
+**R-20 The NearBeats system could provide artists and listeners with the ability to view the most listened-to artist ranking by genre, within 2 seconds.**
+Modulo: Main
+
+1.
+<img width="793" height="473" alt="image" src="https://github.com/user-attachments/assets/5312d026-ac4c-477a-9eca-693d4aa108fb" />
+
+2.
+<img width="792" height="447" alt="image" src="https://github.com/user-attachments/assets/772f8d74-603d-404b-9839-4bff7056254e" />
+
+3.
+<img width="796" height="486" alt="image" src="https://github.com/user-attachments/assets/ecb85c1f-f2ca-42d2-9e1c-7ff8d301219d" />
+
+4.
 <img width="730" height="477" alt="image" src="https://github.com/user-attachments/assets/475103d8-7289-4152-8258-b7c85ac17d0f" />
 
-**R-21 -> En modulo Artist**
+**R-21 The NearBeats system should provide the user with the ability to view the list of songs of a selected artist, in their profile, within 2 seconds.**
+Modulo: Artist
 
-<img width="682" height="468" alt="image" src="https://github.com/user-attachments/assets/be29f4f3-e22c-4ff4-9860-2544606f866f" />
+1.
+<img width="797" height="445" alt="image" src="https://github.com/user-attachments/assets/122119db-8a38-4b0e-8c7c-5d3e0572f0bd" />
 
-<img width="541" height="270" alt="image" src="https://github.com/user-attachments/assets/c5bb9b40-f737-4141-8dd5-c22cbd5524b6" />
+2.
+<img width="702" height="478" alt="image" src="https://github.com/user-attachments/assets/3aa86105-4f3b-47f8-b31e-237925a3aadb" />
 
+3.
+<img width="706" height="471" alt="image" src="https://github.com/user-attachments/assets/f13d075e-511c-46ee-a072-76fe29aafcd7" />
 
+4.
+<img width="704" height="420" alt="image" src="https://github.com/user-attachments/assets/4008aedd-6f05-4df5-aad1-3cdfca6533bb" />
 
-
-<img width="724" height="495" alt="image" src="https://github.com/user-attachments/assets/86c6479e-7549-40db-80bd-1f2cf3053858" />
-
-<img width="727" height="487" alt="image" src="https://github.com/user-attachments/assets/9608580f-279d-4e94-a705-2c82a490dda7" />
-
-<img width="724" height="537" alt="image" src="https://github.com/user-attachments/assets/c2b8ca03-504e-4a73-b4f0-7c98625bdbbd" />
-
-<img width="722" height="525" alt="image" src="https://github.com/user-attachments/assets/32219409-8ff6-475a-9808-3b811c985eb2" />
-
-</div>
 
 <div align="center">
 
