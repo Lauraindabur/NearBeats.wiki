@@ -1,8 +1,10 @@
 
+
+<details>
+<summary> 🌟 Deliverable 1 </summary>
+
 <div align="center">
 
-## **🌟 Deliverable 1**
-***
 ## ***1. Introduction***
 
 </div>
@@ -318,15 +320,20 @@ There are no special packaging instructions for the code or media associated wit
 
 [Backlog](https://github.com/users/Lauraindabur/projects/3)
 </div>
-<div align="center">
+
 
 <br></br>
 
-## **🌟 Deliverable 2**
-***
+</details>
+
+<details>
+<summary> 🌟 Deliverable 2 </summary>
+
+<div align="center">
+
 ## ***1. Architecture % Data***
 
-</div>
+
 
 ### ***1.1 Deployment Diagram***
 ![Sin título](https://github.com/user-attachments/assets/8adb60b4-6844-4e69-bd22-8a1b8fbca829)
@@ -337,6 +344,8 @@ There are no special packaging instructions for the code or media associated wit
 
 <br></br>
 ### ***1.3 Data Model***
+
+</div>
 
 <img  alt="Bases de datos modelo (2)" src="https://github.com/user-attachments/assets/78167409-7d9b-42b5-be53-bd44349e69e8" />
 
@@ -456,7 +465,7 @@ Modulo: Artist
 ## ***3. Video***
 
 </div>
-
+</details>
 
 
 
