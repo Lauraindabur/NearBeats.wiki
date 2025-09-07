@@ -1,4 +1,4 @@
-![alt](url)
+
 
 <details>
 <summary> 🌟 Deliverable 1 </summary>
