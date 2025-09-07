@@ -5,6 +5,9 @@
 
 <div align="center">
 
+
+# **🌟 Deliverable 1**
+
 ## ***1. Introduction***
 
 </div>
@@ -330,6 +333,8 @@ There are no special packaging instructions for the code or media associated wit
 <summary> 🌟 Deliverable 2 </summary>
 
 <div align="center">
+
+# **🌟 Deliverable 2**
 
 ## ***1. Architecture % Data***
 
