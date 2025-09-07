@@ -346,20 +346,15 @@ There are no special packaging instructions for the code or media associated wit
 <br></br>
 
 ### ***1.2 Component Diagram***
-<img width="2502" height="1009" alt="image" src="https://github.com/user-attachments/assets/b0b8a352-b483-4b00-add5-866f3ebb11bd" />
+<img width="2002" height="509" alt="image" src="https://github.com/user-attachments/assets/b0b8a352-b483-4b00-add5-866f3ebb11bd" />
 
 
  **Description of the NearBeats Component Diagram** 
-The **NearBeats** system is designed to manage users, artists, libraries, and songs in a music platform.  
-
+The **NearBeats** system is designed to manage users, artists, libraries, and songs in a music platform.
 - **Library:** play, like, save as favorite, share, see library, upload songs, and follow artists.In library, users can play and manage songs, mark them as liked or favorites, share music, and upload new tracks. They can also follow their favorite artists.  
-
 - **User:** signup, login, logout. In user, account creation and authentication are managed.  
-
 - **Main:** search songs, update song list, view random songs, view song of selected artist, and view most-listened category. In main, users can explore songs through search, update the library, get random recommendations, check specific artist songs, and see top categories.  
-
 - **Artist:** see artist graphic, display listeners count. In artist, users can visualize artist statistics, including graphics and listener counts.  
-
 - **Follows:** view artist followers. In follows, users only can see the artist followers, but is temporally, only for this sprint.  
 
 
