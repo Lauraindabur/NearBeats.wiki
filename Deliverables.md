@@ -490,8 +490,10 @@ Modulo: Artist
 
 **🎶 R-08 The NearBeats system could display the artist’s listener count within 3 seconds.**
 1.
+
 <img width="891" height="991" alt="image" src="https://github.com/user-attachments/assets/293db1af-7fd6-4a38-80b2-ad3fd597266a" />
 2.
+
 <img width="878" height="978" alt="image" src="https://github.com/user-attachments/assets/815a58b1-6e4d-4996-9b56-238c96a9ade0" />
 
 
