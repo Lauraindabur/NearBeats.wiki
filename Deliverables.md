@@ -485,9 +485,14 @@ Modulo: Artist
 <br></br>
 
 **🎶 R-07 If the artist is logged in then, the NearBeats system main module should provide the artist with the ability to see the music play count graph within 4 seconds.**
+<img width="969" height="1052" alt="image" src="https://github.com/user-attachments/assets/ace28c08-4ea9-4d9c-ab55-450117c9880e" />
+
 
 **🎶 R-08 The NearBeats system could display the artist’s listener count within 3 seconds.**
-<img width="517" height="256" alt="image" src="https://github.com/user-attachments/assets/ac7c92eb-d7e7-4c96-8cb0-13ee1fe14c03" />
+1.
+<img width="991" height="1091" alt="image" src="https://github.com/user-attachments/assets/293db1af-7fd6-4a38-80b2-ad3fd597266a" />
+2.
+<img width="978" height="1078" alt="image" src="https://github.com/user-attachments/assets/815a58b1-6e4d-4996-9b56-238c96a9ade0" />
 
 
 
