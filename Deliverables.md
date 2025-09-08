@@ -497,8 +497,24 @@ Modulo: Artist
 <img width="878" height="978" alt="image" src="https://github.com/user-attachments/assets/815a58b1-6e4d-4996-9b56-238c96a9ade0" />
 
 
+## Share/Follow mockups
 
-
+<img width="1917" height="971" alt="1" src="https://github.com/user-attachments/assets/7a39f1cb-926d-475d-99e4-9310bf6b6044" />
+1
+<img width="1918" height="972" alt="2" src="https://github.com/user-attachments/assets/fd83d38d-ba73-4c0e-9012-febbc96198e1" />
+2
+<img width="1918" height="971" alt="3" src="https://github.com/user-attachments/assets/fdbe7458-6a8f-4c70-84f1-751ff7489fbe" />
+3
+<img width="1918" height="972" alt="4" src="https://github.com/user-attachments/assets/33fa156a-7763-4ed5-8933-0fbae06c1e16" />
+4
+<img width="1918" height="971" alt="5" src="https://github.com/user-attachments/assets/9fa78cde-175b-4449-9ea5-64a866cb28c6" />
+5
+<img width="1918" height="972" alt="6" src="https://github.com/user-attachments/assets/9b4a8cc4-49ed-4179-a9ae-1118465ce533" />
+6
+<img width="1918" height="1033" alt="7" src="https://github.com/user-attachments/assets/05b82b48-c3c1-4ee8-8095-f79e6e53397d" />
+7
+<img width="1918" height="972" alt="8" src="https://github.com/user-attachments/assets/e9e17db9-bffd-4b23-aa0d-76c78d6a588d" />
+8
 
 
 
