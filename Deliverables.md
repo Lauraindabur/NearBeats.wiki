@@ -336,7 +336,7 @@ There are no special packaging instructions for the code or media associated wit
 
 # **🌟 Deliverable 2**
 
-## ***1. Architecture % Data***
+## ***1. Architecture & Data***
 
 
 
