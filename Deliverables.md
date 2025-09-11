@@ -347,7 +347,7 @@ There are no special packaging instructions for the code or media associated wit
 
 ### ***1.2 Component Diagram***
 </div>
-<img width="1902" height="409" alt="image" src="https://github.com/user-attachments/assets/d9116746-ae99-43d9-9308-4e4529539aac" />
+<img width="1905" height="409" alt="image" src="https://github.com/user-attachments/assets/d9116746-ae99-43d9-9308-4e4529539aac" />
 
 **Description of the NearBeats Component Diagram**  
 
