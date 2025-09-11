@@ -525,7 +525,18 @@ Modulo: Artist
 ## ***3. Video***
 ## [Link](https://youtu.be/2bzLwYoOXts)
 
-##  **4. Project management**
+## ***4. Repository***
+## [NearBeats repository](https://github.com/Lauraindabur/NearBeats/)
+
+###  Ramas del Repositorio
+**Rama principal (default)**: `main`  
+**Ramas de trabajo actuales**:  
+  - `JuanEsteban`
+  - `branchlaura`
+  - `danbranch`
+  - `sahianbranch`
+
+##  **5. Project management**
 
 | 📂 Section    | 📄 Pages |
 |--------------|---------|
