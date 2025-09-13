@@ -412,6 +412,21 @@ No, I haven't faced any problem.
 This week, I plan to implement the recommendation our teacher gave us about the background color of the "Filter" button.
 
 <hr>
+**✦ Sahian Salome Gutierrez Ossa**
+
+**What work did you complete last week?**
+
+I finished implementing my assigned requirements.
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+For this week, I plan to unify the interface to make it more responsive and gather feedback from people outside the project to see if they can use the web app correctly.
+
+
+<hr>
 
 
 
