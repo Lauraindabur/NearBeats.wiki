@@ -390,6 +390,28 @@ No, I haven’t encountered any issues.
 **What have you planned for this week?**
 
 I plan to implement adding more artist profiles to the databases and improve the design of the requirements.
+ 
+<hr>
+
+## **🌙 Week 7**
+>  🗓 **Date: 11/09/2025**
+<br>
+
+**✦ Daniela Salazar Amaya**
+
+**What work did you complete last week?**
+
+Last week, I finished implementing my assigned requirements.
+
+**Are you facing any problems or issues?**
+
+No, I haven't faced any problem.
+
+**What have you planned for this week?**
+
+This week, I plan to implement the recommendation our teacher gave us about the background color of the "Filter" button.
+
+<hr>
 
 
 
