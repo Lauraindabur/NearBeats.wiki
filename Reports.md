@@ -393,7 +393,7 @@ I plan to implement adding more artist profiles to the databases and improve the
  
 <hr>
 
-## **🌙 Week 7**
+## **🌙 Week 8**
 >  🗓 **Date: 11/09/2025**
 <br>
 
