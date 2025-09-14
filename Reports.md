@@ -431,6 +431,19 @@ For this week, I plan to unify the interface to make it more responsive and gath
 <hr>
 
 
+**✦ Laura Indabur García**
+
+**What work did you complete last week?**
+
+Last week, I finished completing my requirements
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+
+I plan to correct both the component diagram and some visual parts of the application that were recommended to be changed.
 
 <br>
 
