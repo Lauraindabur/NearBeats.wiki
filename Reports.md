@@ -480,3 +480,16 @@ I plan to correct both the component diagram and some visual parts of the applic
 - Stop uploading unnecessary files (temporary files, binaries) by ensuring they are added to .gitignore.
 
 <hr>
+
+## **Restrospective 2**
+> 🗓 **Date: 14/09/2025**
+<br>
+
+
+**What should we start doing (process improvements)?**
+
+**What should we continue to do (best practices)?**
+
+**What should we stop doing (process problems and bottlenecks)?**
+
+<hr>
