@@ -481,7 +481,8 @@ I plan to correct both the component diagram and some visual parts of the applic
 
 <hr>
 
-# **Sprint 1**
+
+# **Sprint 2**
 
 ## **Restrospective 2**
 > 🗓 **Date: 14/09/2025**
