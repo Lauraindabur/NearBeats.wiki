@@ -490,8 +490,8 @@ I plan to correct both the component diagram and some visual parts of the applic
 
 
 **What should we start doing (process improvements)?**
-
-- We should start 
+- 
+- We should start improving the user interface by gathering regular feedback from the team (or test users) and applying small iterative changes.
 
 **What should we continue to do (best practices)?**
 
