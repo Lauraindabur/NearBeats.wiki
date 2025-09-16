@@ -491,7 +491,7 @@ I plan to correct both the component diagram and some visual parts of the applic
 
 **What should we start doing (process improvements)?**
 
--We should  
+- We should start 
 
 **What should we continue to do (best practices)?**
 
@@ -504,5 +504,4 @@ I plan to correct both the component diagram and some visual parts of the applic
 
 - We should stop using merge commands without verifying correctly what each one has in its own branches.
 
-- 
 <hr>
