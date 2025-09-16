@@ -491,10 +491,16 @@ I plan to correct both the component diagram and some visual parts of the applic
 
 **What should we start doing (process improvements)?**
 
-- Keep working on 
 
 **What should we continue to do (best practices)?**
 
+- Keep working, each of us, in our own fields.
+
+- Continue reporting what each of us is doing so that everyone has access to that information.
+
+- 
 **What should we stop doing (process problems and bottlenecks)?**
+
+- We should stop using merge commands without verifying correctly that each one has its own branches.
 
 <hr>
