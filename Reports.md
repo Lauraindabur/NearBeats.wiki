@@ -499,9 +499,10 @@ I plan to correct both the component diagram and some visual parts of the applic
 
 - Continue reporting what each of us is doing so that everyone has access to that information.
 
-- 
+- Continue having our weekly meetings at the usual time.
+
 **What should we stop doing (process problems and bottlenecks)?**
 
-- We should stop using merge commands without verifying correctly what each one has in its own branches.
+- We should stop using merge or other commands without verifying correctly what each one has in its own branches.
 
 <hr>
