@@ -428,6 +428,7 @@ No, I haven’t encountered any issues.
 For this week, I plan to unify the interface to make it more responsive and gather feedback from people outside the project to see if they can use the web app correctly.
 
 <hr>
+
 **✦ Juan Esteban Orrego**
 
 **What work did you complete last week?**
