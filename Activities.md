@@ -152,5 +152,12 @@ https://miro.com/welcomeonboard/UWhxY2VtSHFDK0JNeGIyZkJabTBZL0pLR2Z6a2hEVjhsN2NC
 <img width="1121" height="546" alt="image" src="https://github.com/user-attachments/assets/3f91b61c-0fd6-4af8-a8f2-6e3fec39236f" />
 
 
+## **Logo**
+<img alt="NearBeatsLogo2" src="https://github.com/user-attachments/assets/cd01e3c3-e3c9-4311-8a26-1904fa7d68d0" />
+
+
+
+
+
 
 
