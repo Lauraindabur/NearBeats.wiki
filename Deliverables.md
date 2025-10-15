@@ -568,3 +568,9 @@ Modulo: Artist
 ### ***1.3 Data Model***
 
 
+## **2. Corporate Image**
+
+## **3. Repository**
+
+## **4. Video**
+
