@@ -606,15 +606,21 @@ Recommending local artist and music
 ## **3. Repository**
 ## [NearBeats repository](https://github.com/Lauraindabur/NearBeats/)
 
-###  Ramas del Repositorio
-**Rama principal (default)**: `main`  
-**Ramas de trabajo actuales**:  
-  - `JuanEsteban`
-  - `branchlaura`
-  - `danbranch`
-  - `sahianbranch`
+### Repository Branches
+
+**Main branch (default)**: `main`
+
+**Current working branches**:
+
+* `JuanEsteban`
+* `branchlaura`
+* `danbranch`
+* `sahianbranch`
+
 
 ## **4. Video**
+
+**Link:**
 
 
 ##  **5. Project management**
