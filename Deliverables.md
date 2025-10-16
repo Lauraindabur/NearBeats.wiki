@@ -562,6 +562,7 @@ Modulo: Artist
 
 ### ***1.1 Deployment Diagram***
 
+![noiphr](https://github.com/user-attachments/assets/1f1b7ba3-5c8f-4019-9374-e2517ffbbd31)
 
 ### ***1.2 Component Diagram***
 
