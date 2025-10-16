@@ -473,7 +473,7 @@ I plan to correct both the component diagram and some visual parts of the applic
 
 **What work did you complete last week?**
 
-Last week, I worked on improving the non-functional requirements of the NearBeats system, following the recommendations provided during the sprint review.
+Last week, I worked on improving the non-functional requirements of the NearBeats web app, following the recommendations provided during the sprint review.
 
 **Are you facing any problems or issues?**
 
@@ -494,7 +494,7 @@ This week, I plan to continue refining and updating the non-functional requireme
 
 **What work did you complete last week?**
 
-Last week, I completed the assigned non-functional requirements of the NearBeats system, based on the feedback from the sprint review.
+Last week, I completed the assigned non-functional requirements of the NearBeats web app, based on the feedback from the sprint review.
 
 **Are you facing any problems or issues?**
 
@@ -513,7 +513,7 @@ This week, I plan to work on defining the brand identity for NearBeats, focusing
 
 **What work did you complete last week?**
 
-Last week, we completed the brand identity for the NearBeats system, including its visual style and overall concept.
+Last week, we completed the brand identity for the NearBeats web app, including its visual style and overall concept.
 
 **Are you facing any problems or issues?**
 
