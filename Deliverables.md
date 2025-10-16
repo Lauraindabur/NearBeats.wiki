@@ -584,9 +584,13 @@ Finally, we modified the **Artist** entity to adapt it to these new relationship
 ## **2. Corporate Image**
 
 ### **Logo**
-<img alt="NearBeatsLogo2" src="https://github.com/user-attachments/assets/cd01e3c3-e3c9-4311-8a26-1904fa7d68d0" />
+<p align="center">
+<img alt="NearBeatsLogo2" src="https://github.com/user-attachments/assets/cd01e3c3-e3c9-4311-8a26-1904fa7d68d0" width="700" />
+</p>
 
 ### **Slogan**
+
+Recommending local artist and music
 
 ### **Color palette**
 <p align="center">
