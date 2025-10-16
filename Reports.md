@@ -483,6 +483,20 @@ No, I haven’t encountered any issues.
 
 This week, I plan to continue refining and updating the non-functional requirements, making sure they fully align with the project goals and feedback from the review.
 
+**✦ Juan Esteban Orrego**
+
+**What work did you complete last week?**
+
+Last week, i started working on some of the feedback given by our teacher.
+
+**Are you facing any problems or issues?**
+
+No, no problems yet.
+
+**What have you planned for this week?**
+
+This week,i plan on finishing the enhancements given in the teacher's feedback.
+
 <hr>
 
 
@@ -504,6 +518,20 @@ No, I haven’t encountered any issues.
 
 This week, I plan to work on defining the brand identity for NearBeats, focusing on elements like style, tone, and visual consistency.
 
+**✦ Juan Esteban Orrego**
+
+**What work did you complete last week?**
+
+I completed the enhancements i had in mind.
+
+**Are you facing any problems or issues?**
+
+Nope.
+
+**What have you planned for this week?**
+
+I have planned adding new shortcuts in the navbar.
+
 
 ## **🌙 Week 11**
 >  🗓 **Date: 29/09/2025**
@@ -523,6 +551,20 @@ No, I haven’t encountered any issues.
 
 This week, I plan to work on my assigned functional requirements for NearBeats (playlists).
 
+**✦ Juan Esteban Orrego**
+
+**What work did you complete last week?**
+
+Last week i finished adding the new elements in the navbar.
+
+**Are you facing any problems or issues?**
+
+No.
+
+**What have you planned for this week?**
+
+I have planned adjusting the deployment diagram to meet the new models in our database.
+
 
 ## **🌙 Week 12**
 >  🗓 **Date: 06/10/2025**
@@ -541,6 +583,20 @@ No, I haven’t encountered any issues.
 **What have you planned for this week?**
 
 This week, I plan to update the data model to reflect the latest changes and improvements in the web app
+
+**✦ Juan Esteban Orrego**
+
+**What work did you complete last week?**
+
+Last week i finished the updated deployment diagram.
+
+**Are you facing any problems or issues?**
+
+No.
+
+**What have you planned for this week?**
+
+I have planned to make my part of the video and when my teammates send me their parts join them in said video.
 
 <br>
 
