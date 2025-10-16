@@ -574,3 +574,15 @@ Modulo: Artist
 
 ## **4. Video**
 
+
+##  **5. Project management**
+
+| 📂 Section    | 📄 Pages |
+|--------------|---------|
+| 🏠 Home       | [Go](Home) |
+| 📌 Activities | [Go](Activities) |
+| 📦 Deliverables | [Go](Deliverables) |
+| 📑 Reports   | [Weeklies and sprint review](Reports) |
+
+[Backlog](https://github.com/users/Lauraindabur/projects/3)
+
