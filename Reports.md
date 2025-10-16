@@ -463,6 +463,87 @@ I plan to correct both the component diagram and some visual parts of the applic
 
 <br>
 
+# **Sprint 3**
+
+## **🌙 Week 9**
+>  🗓 **Date: 15/09/2025**
+<br>
+
+**✦ Sahian Salome Gutierrez Ossa**
+
+**What work did you complete last week?**
+
+Last week, I worked on improving the non-functional requirements of the NearBeats system, following the recommendations provided during the sprint review.
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+
+This week, I plan to continue refining and updating the non-functional requirements, making sure they fully align with the project goals and feedback from the review.
+
+<hr>
+
+
+## **🌙 Week 10**
+>  🗓 **Date: 22/09/2025**
+<br>
+
+**✦ Sahian Salome Gutierrez Ossa**
+
+**What work did you complete last week?**
+
+Last week, I completed the assigned non-functional requirements of the NearBeats system, based on the feedback from the sprint review.
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+
+This week, I plan to work on defining the brand identity for NearBeats, focusing on elements like style, tone, and visual consistency.
+
+
+## **🌙 Week 11**
+>  🗓 **Date: 11/09/2025**
+<br>
+
+**✦ Sahian Salome Gutierrez Ossa**
+
+**What work did you complete last week?**
+
+Last week, we completed the brand identity for the NearBeats system, including its visual style and overall concept.
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+
+This week, I plan to work on my assigned functional requirements for NearBeats (playlists).
+
+
+## **🌙 Week 12**
+>  🗓 **Date: 11/09/2025**
+<br>
+
+**✦ Sahian Salome Gutierrez Ossa**
+
+**What work did you complete last week?**
+
+Last week, I completed the assigned functional requirements for the NearBeats web app
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+
+This week, I plan to update the data model to reflect the latest changes and improvements in the web app
+
+<br>
+
 # **🔄 Retrospective**
 <br>
 
