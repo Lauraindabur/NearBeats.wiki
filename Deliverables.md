@@ -569,6 +569,17 @@ Modulo: Artist
 ### ***1.3 Data Model***
 <img alt="Bases de datos modelo (3)" src="https://github.com/user-attachments/assets/41c4b6c9-ca92-4256-aab0-82b46a9538e1" />
 
+**Implemented Changes**
+
+One of the first changes we made was incorporating the **Playlist** and **PlaylistSong** tables. We added these to address **R-03**, which states that users should be able to create their own playlists. With this, **NearBeats** allows users to organize their music as they like and keep it all in one place. Additionally, this change is also related to **R-17**, since these entities enable users to quickly access their playlists and favorites from the main menu, making the experience much more seamless.
+
+After that, we added the **Follow** table, which directly connects users with the artists they choose to follow. This change corresponds to **R-05**, as it allows users to view artists’ events from their profiles, and also to **R-13**, which involves sending a notification when a followed artist releases a new song or album. This relationship was key to making **NearBeats** feel more social and keeping users connected with their favorite artists.
+
+Continuing along that line, we also included the **Notification** entity, which is responsible for storing the messages or alerts that the web app sends to users. We created it specifically to fulfill **R-13**, since we needed a way to store when a notification is sent, whether it has been delivered, and what information it contains. This allowed the  NearBeats to automatically notify users about new releases or activities from the artists they follow.
+
+Finally, we modified the **Artist** entity to adapt it to these new relationships and allow better integration with the social and notification features of the web app.
+
+
 
 ## **2. Corporate Image**
 
