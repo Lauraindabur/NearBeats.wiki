@@ -570,6 +570,16 @@ Modulo: Artist
 
 ## **2. Corporate Image**
 
+### **Logo**
+
+### **Slogan**
+
+### **Color palette**
+
+### **Screenshots of the main interfaces: brand identity
+
+
+
 ## **3. Repository**
 
 ## **4. Video**
