@@ -567,7 +567,7 @@ Modulo: Artist
 ### ***1.2 Component Diagram***
 
 ### ***1.3 Data Model***
-<img width="2220" height="1426" alt="Bases de datos modelo (3)" src="https://github.com/user-attachments/assets/41c4b6c9-ca92-4256-aab0-82b46a9538e1" />
+<img alt="Bases de datos modelo (3)" src="https://github.com/user-attachments/assets/41c4b6c9-ca92-4256-aab0-82b46a9538e1" />
 
 
 ## **2. Corporate Image**
