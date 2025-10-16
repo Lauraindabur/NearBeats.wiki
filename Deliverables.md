@@ -571,16 +571,26 @@ Modulo: Artist
 ## **2. Corporate Image**
 
 ### **Logo**
+<img alt="NearBeatsLogo2" src="https://github.com/user-attachments/assets/cd01e3c3-e3c9-4311-8a26-1904fa7d68d0" />
 
 ### **Slogan**
 
 ### **Color palette**
 
-### **Screenshots of the main interfaces: brand identity
+### **Screenshots of the main interfaces: brand identity**
 
 
 
 ## **3. Repository**
+## [NearBeats repository](https://github.com/Lauraindabur/NearBeats/)
+
+###  Ramas del Repositorio
+**Rama principal (default)**: `main`  
+**Ramas de trabajo actuales**:  
+  - `JuanEsteban`
+  - `branchlaura`
+  - `danbranch`
+  - `sahianbranch`
 
 ## **4. Video**
 
