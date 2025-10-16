@@ -565,6 +565,12 @@ Modulo: Artist
 ![noiphr](https://github.com/user-attachments/assets/1f1b7ba3-5c8f-4019-9374-e2517ffbbd31)
 
 ### ***1.2 Component Diagram***
+<img width="2127" height="773" alt="image" src="https://github.com/user-attachments/assets/167686ef-67de-4147-830b-0117bbb2a098" />
+
+**Implemented Changes**
+
+The implemented changes include the addition of methods related to R-03: If the user is logged in, then the NearBeats system could provide the user with the ability to create a playlist within 2 seconds. These are found in the Library component and are used to create and view playlist details ( playlist_detail , delete_playlist , create_playlist ), as well as play_song to listen to a playlist. In the Artist component, the display_notification_alert method from R13 was added so that followers are alerted of songs uploaded by new artists, in addition to view_artist_events from R5 to view events on each artist's profile page, and view_social_media to view the artist's social media profile.
+
 
 ### ***1.3 Data Model***
 <img alt="Bases de datos modelo (3)" src="https://github.com/user-attachments/assets/41c4b6c9-ca92-4256-aab0-82b46a9538e1" />
