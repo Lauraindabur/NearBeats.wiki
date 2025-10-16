@@ -589,6 +589,11 @@ Finally, we modified the **Artist** entity to adapt it to these new relationship
 ### **Slogan**
 
 ### **Color palette**
+<p align="center">
+  <img alt="NearBeats" src="https://github.com/user-attachments/assets/240ea595-dc68-4981-aafd-b06ea163d432" width="700">
+</p>
+
+
 
 ### **Screenshots of the main interfaces: brand identity**
 
