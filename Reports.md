@@ -497,6 +497,19 @@ No, no problems yet.
 
 This week,i plan on finishing the enhancements given in the teacher's feedback.
 
+**✦ Laura Indabur García**
+
+**What work did you complete last week?**
+
+Last week I worked on improving some elements of the main page design.
+
+**Are you facing any problems or issues?**
+
+No, no problems yet.
+
+**What have you planned for this week?**
+
+I plan to review delivery 3 and start working on the assigned functional requirements.
 <hr>
 
 
@@ -532,6 +545,20 @@ Nope.
 
 I have planned adding new shortcuts in the navbar.
 
+**✦ Laura Indabur García**
+
+**What work did you complete last week?**
+
+Last week I finished the code sketch for one of the assigned queries.
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+
+This week, I plan to improve the code to upload it to GitHub and start with the second proposed function.
+
 
 ## **🌙 Week 11**
 >  🗓 **Date: 29/09/2025**
@@ -565,6 +592,19 @@ No.
 
 I have planned adjusting the deployment diagram to meet the new models in our database.
 
+**✦ Laura Indabur García**
+
+**What work did you complete last week?**
+
+Last week I finished creating the color palette with my colleagues for the website's logo.
+
+**Are you facing any problems or issues?**
+
+No nop.
+
+**What have you planned for this week?**
+
+I plan to review what changes should be updated in the component diagram.
 
 ## **🌙 Week 12**
 >  🗓 **Date: 06/10/2025**
@@ -597,6 +637,20 @@ No.
 **What have you planned for this week?**
 
 I have planned to make my part of the video and when my teammates send me their parts join them in said video.
+
+**✦ Laura Indabur García**
+
+**What work did you complete last week?**
+
+Last week I finished updating some diagrams where things were missing from my code.
+
+**Are you facing any problems or issues?**
+
+Nop, i haven’t encountered any issues.
+
+**What have you planned for this week?**
+
+I have planned to finish delivery 3 with the video and make the pitch.
 
 <br>
 
