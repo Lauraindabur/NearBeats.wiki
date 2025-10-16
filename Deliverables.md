@@ -601,6 +601,11 @@ Recommending local artist and music
 
 ### **Screenshots of the main interfaces: brand identity**
 
+<img width="1365" height="693" alt="image" src="https://github.com/user-attachments/assets/c5553afd-d414-4fa6-87f2-4b6c84819a1c" />
+
+<img width="1364" height="639" alt="image" src="https://github.com/user-attachments/assets/4bfad726-01b2-4488-bc90-688374cfced4" />
+
+<img width="1354" height="635" alt="image" src="https://github.com/user-attachments/assets/67d08eb6-57e1-4abb-8eac-f0d14a576473" />
 
 
 ## **3. Repository**
