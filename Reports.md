@@ -510,8 +510,23 @@ No, no problems yet.
 **What have you planned for this week?**
 
 I plan to review delivery 3 and start working on the assigned functional requirements.
-<hr>
 
+
+**✦ Daniela Salazar Amaya**
+
+**What work did you complete last week?**
+
+Last week, I worked on implementing some of the suggestions given by the professor during the sprint review.
+
+**Are you facing any problems or issues?**
+
+No.
+
+**What have you planned for this week?**
+
+This week, I plan to continue implementing the other suggestions that our teacher gave to us.
+
+<hr>
 
 ## **🌙 Week 10**
 >  🗓 **Date: 22/09/2025**
@@ -558,7 +573,20 @@ No, I haven’t encountered any issues.
 **What have you planned for this week?**
 
 This week, I plan to improve the code to upload it to GitHub and start with the second proposed function.
+ 
+**✦ Daniela Salazar Amaya**
 
+**What work did you complete last week?**
+
+Last week, I worked on finishing the implementation of the suggestions given by the professor during the sprint review.
+
+**Are you facing any problems or issues?**
+
+No.
+
+**What have you planned for this week?**
+
+This week, I plan to integrate our branding identity into our project.
 
 ## **🌙 Week 11**
 >  🗓 **Date: 29/09/2025**
@@ -606,6 +634,20 @@ No nop.
 
 I plan to review what changes should be updated in the component diagram.
 
+**✦ Daniela Salazar Amaya**
+
+**What work did you complete last week?**
+
+Last week, I finished implementing, in some apps, our branding indentity into our project.
+
+**Are you facing any problems or issues?**
+
+No.
+
+**What have you planned for this week?**
+
+"This week, I plan to start implementing one of the main functionalities assigned to me."
+
 ## **🌙 Week 12**
 >  🗓 **Date: 06/10/2025**
 <br>
@@ -651,6 +693,20 @@ Nop, i haven’t encountered any issues.
 **What have you planned for this week?**
 
 I have planned to finish delivery 3 with the video and make the pitch.
+
+**✦ Daniela Salazar Amaya**
+
+**What work did you complete last week?**
+
+Last week, I focused on implementing the R-05 functionality.
+
+**Are you facing any problems or issues?**
+
+No.
+
+**What have you planned for this week?**
+
+This week, I plan to continue implementing the R-05 functionality.
 
 <br>
 
