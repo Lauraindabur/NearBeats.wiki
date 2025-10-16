@@ -506,7 +506,7 @@ This week, I plan to work on defining the brand identity for NearBeats, focusing
 
 
 ## **🌙 Week 11**
->  🗓 **Date: 11/09/2025**
+>  🗓 **Date: 29/09/2025**
 <br>
 
 **✦ Sahian Salome Gutierrez Ossa**
@@ -525,7 +525,7 @@ This week, I plan to work on my assigned functional requirements for NearBeats (
 
 
 ## **🌙 Week 12**
->  🗓 **Date: 11/09/2025**
+>  🗓 **Date: 06/10/2025**
 <br>
 
 **✦ Sahian Salome Gutierrez Ossa**
