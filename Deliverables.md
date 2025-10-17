@@ -609,9 +609,10 @@ Recommending local artist and music
 
 <img width="1365" height="693" alt="image" src="https://github.com/user-attachments/assets/c5553afd-d414-4fa6-87f2-4b6c84819a1c" />
 
-<img width="1364" height="639" alt="image" src="https://github.com/user-attachments/assets/4bfad726-01b2-4488-bc90-688374cfced4" />
+<img width="1901" height="968" alt="image" src="https://github.com/user-attachments/assets/437fa2a3-6943-4b12-997e-c4458fbdfbce" />
 
-<img width="1354" height="635" alt="image" src="https://github.com/user-attachments/assets/67d08eb6-57e1-4abb-8eac-f0d14a576473" />
+<img width="1901" height="970" alt="image" src="https://github.com/user-attachments/assets/d099b5b0-aff0-4090-9523-7df7d384d29c" />
+
 
 
 ## **3. Repository**
