@@ -710,6 +710,24 @@ This week, I plan to continue implementing the R-05 functionality.
 
 <br>
 
+## **🌙 Week 13**
+>  🗓 **Date: 13/10/2025**
+<br>
+
+**✦ Daniela Salazar Amaya**
+
+**What work did you complete last week?**
+
+Last week, I finished implementing the R-05 functionality.
+
+**Are you facing any problems or issues?**
+
+Yes, I faced a few issues, but nothing that couldn't be resolved.
+
+**What have you planned for this week?**
+
+This week, I will finish implementing my assigned functional requirements for NearBeats (playlists), which is my last requirement for this sprint
+
 # **🔄 Retrospective**
 <br>
 
