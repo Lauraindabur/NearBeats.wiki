@@ -657,30 +657,39 @@ Recommending local artist and music
 
 </div>
 
-| Code   | Requirements |
-|--------|--------------|
-| R-04   | The NearBeats system’s main module shall provide the user with the ability to listen to a song within 1 second. |
-| R-11   | If the user clicks the "Generate" button on the main module, then the NearBeats system shall display a random song filtered by genre, emotion, release date, or no filter, within 3 seconds. |
-| R-16   | The NearBeats search bar shall provide the user with the ability to search for songs from title, artist or genre as keywords within 3 seconds. |
-| R-02.2 | The NearBeats system shall provide the user with the ability to see the library page with all the published songs, within 2 seconds. |
-| R-01   | If the user is logged in, then the NearBeats system’s main module should provide the user with the ability to like a song, indicating appreciation for the song, within 2 seconds. |
-| R-02   | If the user is logged in, then the NearBeats system’s main module should provide the user with the ability to save a song in Favorites within 2 seconds. |
-| R-02.1 | If the user is logged in, then the NearBeats system’s main module should provide the user with the ability to see the list of saved favorites, within 2 seconds. |
-| R-07   | If the artist is logged in then, the NearBeats system main module should provide the artist with the ability to see the music play count graph within 4 seconds. |
-| R-09   | While the user is not logged in, the NearBeats main system module should provide the user with the ability to log in within 4 seconds. |
-| R-14   | If the user applies a filter through the NearBeats search bar, then the recommendation engine should update the list of recommended songs based on the selected genre, release year, or emotion within 3 seconds. |
-| R-18   | If the user is an artist, then the system should provide the user with the ability to upload songs if and only if the file is in mp3 Format, within 10 seconds. |
-| R-19   | The NearBeats system should provide the user with the ability to create an account as an artist or listener by entering email, name, password and a role, within 10 seconds. |
-| R-21   | The NearBeats system should provide the user with the ability to view the list of songs of a selected artist, in their profile, within 2 seconds. |
-| R-03   | If the user is logged in, then the NearBeats system could provide the user with the ability to create a playlist within 2 seconds. |
-| R-05   | The NearBeats system’s main module could provide the user with the ability to view the artist’s events in their profile within 3 seconds. |
-| R-06   | The NearBeats system could provide the user with the ability to view the artist’s social media links within 2 seconds. |
-| R-08   | The NearBeats system could display the artist’s listener count within 3 seconds. |
-| R-10   | If the user is logged in then, the NearBeats system could provide the user with the ability to follow an artist within 3 seconds. |
-| R-12   | If the user clicks the share button on a song, then the NearBeats system could generate a public shareable link to that song without requiring the user to be logged in, within 2 seconds. |
-| R-13   | If a followed artist publishes a new release, then the NearBeats notification service could alert the user within 1 hour of publication. |
-| R-15   | As soon as the user clicks on a song to view its details, the system could display the release date within 1 second. |
-| R-17   | If the user is logged in and on the main module, then the NearBeats system could provide direct access to the user’s Favorites and Playlists library through a navigation menu. |
-| R-20   | The NearBeats system could provide artists and listeners with the ability to view the most listened-to artist ranking by genre, within 2 seconds. |
-| R-22   | The NearBeats system could provide the artist and listeners with the ability to view the artist’s followers within 2 seconds. |
-| R-23   | If the user clicks the share button on a playlist, then the NearBeats system could generate a private shareable link to that playlist if and only if the user is logged in, within 2 seconds. |
+| Code   | Requirements | Developed(Yes/No) | Sprint |
+|--------|--------------|-------------------|--------|
+| R-04   | The NearBeats system’s main module shall provide the user with the ability to listen to a song within 1 second. | Yes | 1 |
+| R-11   | If the user clicks the "Generate" button on the main module, then the NearBeats system shall display a random song filtered by genre, emotion, release date, or no filter, within 3 seconds. | Yes | 1 |
+| R-16   | The NearBeats search bar shall provide the user with the ability to search for songs from title, artist or genre as keywords within 3 seconds. | Yes | 1 |
+| R-01   | If the user is logged in, then the NearBeats system’s main module should provide the user with the ability to like a song, indicating appreciation for the song, within 2 seconds. | Yes | 2 |
+| R-02   | If the user is logged in, then the NearBeats system’s main module should provide the user with the ability to save a song in Favorites within 2 seconds. | Yes | 2 |
+| R-02.1 | If the user is logged in, then the NearBeats system’s main module should provide the user with the ability to see the list of saved favorites, within 2 seconds. |  Yes | 2 |
+| R-02.2 | The NearBeats system should provide the user with the ability to see the library page with all the published songs, within 2 seconds. |  Yes | 1 |
+| R-07   | If the artist is logged in then, the NearBeats system main module should provide the artist with the ability to see the music play count graph within 4 seconds. | Yes | 2 |
+| R-09   | While the user is not logged in, the NearBeats main system module should provide the user with the ability to log in within 4 seconds. | Yes | 1 |
+| R-14   | If the user applies a filter through the NearBeats search bar, then the recommendation engine should update the list of recommended songs based on the selected genre, release year, or emotion within 3 seconds. | Yes | 1 |
+| R-18   | If the user is an artist, then the system should provide the user with the ability to upload songs if and only if the file is in mp3 Format, within 10 seconds. | Yes | 1 |
+| R-19   | The NearBeats system should provide the user with the ability to create an account as an artist or listener by entering email, name, password and a role, within 10 seconds. | Yes | 1 |
+| R-19.1   | If the user is logged in, then the Nearbeats system should provide the user with the ability to logout from their account, within 3 seconds. | Yes | 1 |
+| R-21   | The NearBeats system should provide the user with the ability to view the list of songs of a selected artist, in their profile, within 2 seconds. | Yes | 2 |
+| R-03   | If the user is logged in, then the NearBeats system could provide the user with the ability to create a playlist within 2 seconds. | Yes | 3 |
+| R-03.1   | If the user is logged in, then the system could provide the user with the ability to add a song to an existing playlist within 2 seconds. | Yes | 3 |
+| R-03.2 | If the user is logged in, then the system could provide the user with the ability to remove a song from a playlist within 2 seconds. | Yes | 3 |
+| R-03.3 | If the user is logged in, then the system could provide the user with the ability to delete a playlist within 2 seconds. | Yes | 3 |
+| R-05   | The NearBeats system’s main module could provide the user with the ability to view the artist’s events in their profile within 3 seconds. | Yes | 3 |
+| R-06   | The NearBeats system could provide the user with the ability to view the artist’s social media links within 2 seconds. | Yes | 3 |
+| R-08   | The NearBeats system could display the artist’s listener count within 3 seconds. | Yes | 2 |
+| R-10   | If the user is logged in then, the NearBeats system could provide the user with the ability to follow an artist within 3 seconds. | Yes | 2 |
+| R-12   | If the user clicks the share button on a song, then the NearBeats system could generate a public shareable link to that song without requiring the user to be logged in, within 2 seconds. | Yes | 2 |
+| R-13   | If a followed artist publishes a new release, then the NearBeats notification service could alert the user within 1 hour of publication. | Yes | 3 |
+| R-15   | As soon as the user clicks on a song to view its details, the system could display the release date within 1 second. | Yes | 3 |
+| R-17   | If the user is logged in and on the main module, then the NearBeats system could provide direct access to the user’s Favorites and Playlists library through a navigation menu. | Yes | 3 |
+| R-20   | The NearBeats system could provide artists and listeners with the ability to view the most listened-to artist ranking by genre, within 2 seconds. | Yes | 2 |
+| R-22   | The NearBeats system could provide the artist and listeners with the ability to view the artist’s followers within 2 seconds. | Yes | 2 |
+| R-23   | If the user clicks the share button on a playlist, then the NearBeats system could generate a private shareable link to that playlist if and only if the user is logged in, within 2 seconds. | Yes | 3 |
+
+
+<br></br>
+
+</details>
