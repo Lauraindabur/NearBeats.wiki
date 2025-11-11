@@ -646,6 +646,7 @@ Recommending local artist and music
 
 [Backlog](https://github.com/users/Lauraindabur/projects/3)
 
+<details>
 <summary> 🌟 Deliverable 4 </summary>
 
 <div align="center">
