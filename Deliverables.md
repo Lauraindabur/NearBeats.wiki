@@ -694,6 +694,17 @@ Recommending local artist and music
 | R-22   | The NearBeats system could provide the artist and listeners with the ability to view the artist’s followers within 2 seconds. | Yes | 2 |
 | R-23   | If the user clicks the share button on a playlist, then the NearBeats system could generate a private shareable link to that playlist if and only if the user is logged in, within 2 seconds. | Yes | 3 |
 
+## ***2. System Design ***
+
+### *** 2.1 Deployment Diagram***
+
+![noiphr](https://github.com/user-attachments/assets/1f1b7ba3-5c8f-4019-9374-e2517ffbbd31)
+
+### ***2.2 Component Diagram***
+<img width="1126" height="343" alt="image" src="https://github.com/user-attachments/assets/9a8cc697-3978-4bd4-9de4-9afaa9f20133" />
+
+### ***1.3 Data Model***
+<img alt="Bases de datos modelo (3)" src="https://github.com/user-attachments/assets/41c4b6c9-ca92-4256-aab0-82b46a9538e1" />
 
 <br></br>
 
