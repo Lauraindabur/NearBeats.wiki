@@ -776,6 +776,7 @@ I finished redesigning some requirements that have been in place since the previ
 No, I haven’t encountered any issues.
 
 **What have you planned for this week?**
+
 This week, I don’t have any tasks scheduled
 
 ## **🌙 Week 15**
@@ -807,6 +808,7 @@ Last week, I didn’t have any new tasks assigned, as I had already completed al
 No, I haven’t encountered any issues.
 
 **What have you planned for this week?**
+
 This week, I don’t have any tasks scheduled
 
 ## **🌙 Week 16**
@@ -837,6 +839,7 @@ Last week, I didn’t have any new tasks assigned, as I had already completed al
 No, I haven’t encountered any issues.
 
 **What have you planned for this week?**
+
 This week, I don’t have any tasks scheduled
 
 ## **🌙 Week 17**
@@ -868,6 +871,7 @@ Last week, I didn’t have any new tasks assigned, as I had already completed al
 No, I haven’t encountered any issues.
 
 **What have you planned for this week?**
+
 Together, we will deploy the web app according to workshop 4.
 
 
