@@ -808,6 +808,7 @@ No, I haven’t encountered any issues.
 
 **What have you planned for this week?**
 This week, I don’t have any tasks scheduled
+
 ## **🌙 Week 16**
 >  🗓 **Date: 03/11/2025**
 <br>
@@ -825,6 +826,18 @@ No, I haven’t encountered any issues.
 **What have you planned for this week?**
 This week, I plan to update the data model to reflect the latest changes and improvements in the web app
 
+**✦ Laura Indabur García**
+
+**What work did you complete last week?**
+
+Last week, I didn’t have any new tasks assigned, as I had already completed all my previous requirements.
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+This week, I don’t have any tasks scheduled
 
 ## **🌙 Week 17**
 >  🗓 **Date: 10/11/2025**
@@ -844,7 +857,18 @@ No, I haven’t encountered any issues.
 This week, I plan to work on the project documentation and make the necessary updates for Deliverable 4, as well as deploy the web application.
 
 
+**✦ Laura Indabur García**
 
+**What work did you complete last week?**
+
+Last week, I didn’t have any new tasks assigned, as I had already completed all my previous requirements.
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+Together, we will deploy the web app according to workshop 4.
 
 
 
