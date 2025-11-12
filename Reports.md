@@ -889,7 +889,7 @@ This week, I plan to work on the project documentation and make the necessary up
 <br>
 
 **What should we start doing (process improvements)?**
--We should start assigning small code review tasks to ensure consistency and quality across modules.
+- We should start assigning small code review tasks to ensure consistency and quality across modules.
 
 
 **What should we continue to do (best practices)?**
