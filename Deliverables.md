@@ -703,10 +703,21 @@ Recommending local artist and music
 ### ***2.2 Component Diagram***
 <img width="1126" height="343" alt="image" src="https://github.com/user-attachments/assets/9a8cc697-3978-4bd4-9de4-9afaa9f20133" />
 
-### ***1.3 Data Model***
+### ***2.3 Data Model***
 <img  alt="Bases de datos modelo (5)" src="https://github.com/user-attachments/assets/6e34a7e6-50d4-4fbe-a96d-1da4ef3f44a8" />
 The module for managing events associated with artists has been added. This update allows events linked to each artist to be recorded, stored, and consulted within the database, thus expanding the functionality of the system and its relational model.
 
+
+## ***3. Usability analysis***
+
+## ***4. Repository***
+
+### ***Commits:***
+
+https://github.com/Lauraindabur/NearBeats/commits/main/
+
+### ***README:***
+https://github.com/Lauraindabur/NearBeats/blob/main/README.md
 
 <br></br>
 
