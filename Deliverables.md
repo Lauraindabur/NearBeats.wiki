@@ -704,7 +704,9 @@ Recommending local artist and music
 <img width="1126" height="343" alt="image" src="https://github.com/user-attachments/assets/9a8cc697-3978-4bd4-9de4-9afaa9f20133" />
 
 ### ***1.3 Data Model***
-<img alt="Bases de datos modelo (3)" src="https://github.com/user-attachments/assets/41c4b6c9-ca92-4256-aab0-82b46a9538e1" />
+<img alt="Bases de datos modelo (4)" src="https://github.com/user-attachments/assets/be90d87e-abda-4f31-a191-a853e9c2f348" />
+The module for managing events associated with artists has been added. This update allows events linked to each artist to be recorded, stored, and consulted within the database, thus expanding the functionality of the system and its relational model.
+
 
 <br></br>
 
