@@ -894,9 +894,10 @@ This week, I plan to work on the project documentation and make the necessary up
 
 **What should we continue to do (best practices)?**
 
--Continue with the  communication and task coordination we’ve maintained throughout the sprints.
--Keep holding our weekly meetings to track progress and discuss any needed improvements.
+- Continue with the  communication and task coordination we’ve maintained throughout the sprints.
+- Keep holding our weekly meetings to track progress and discuss any needed improvements.
 - We should keep working each of us in our own fields.
 - Continue reporting what each of us is doing so that everyone has access to that information.
 
 **What should we stop doing (process problems and bottlenecks)?**
+- Some tasks depend on others being completed first, and that sometimes blocks progress for some members.
