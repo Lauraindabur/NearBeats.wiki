@@ -710,6 +710,16 @@ The module for managing events associated with artists has been added. This upda
 
 ## ***3. Usability analysis***
 
+
+
+
+| Comment / Observation                                                                 | Possible Improvement Action                                                    | Improvement Implementation (Yes / No) |
+|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|--------------------------------------|
+|  One user suggested making the website responsive for better viewing on mobile devices.             | Adapt the layout to be fully responsive using CSS media queries.              | No                                  |
+| The same user mentioned that the slogan text on the home page is slightly small.        | Increase the slogan font size to improve visibility and emphasis.        | No                               |
+                               
+
+
 ## ***4. Repository***
 
 ### ***Commits:***
