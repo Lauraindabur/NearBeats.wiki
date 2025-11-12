@@ -719,6 +719,21 @@ https://github.com/Lauraindabur/NearBeats/commits/main/
 ### ***README:***
 https://github.com/Lauraindabur/NearBeats/blob/main/README.md
 
+
+## ***5.Video***
+
+
+##  ***6. Project management***
+
+| 📂 Section    | 📄 Pages |
+|--------------|---------|
+| 🏠 Home       | [Go](Home) |
+| 📌 Activities | [Go](Activities) |
+| 📦 Deliverables | [Go](Deliverables) |
+| 📑 Reports   | [Weeklies and sprint review](Reports) |
+
+[Backlog](https://github.com/users/Lauraindabur/projects/3)
+
 <br></br>
 
 </details>
