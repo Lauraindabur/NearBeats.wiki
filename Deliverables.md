@@ -645,7 +645,7 @@ Recommending local artist and music
 | 📑 Reports   | [Weeklies and sprint review](Reports) |
 
 [Backlog](https://github.com/users/Lauraindabur/projects/3)
-
+</div>
 <br></br>
 
 </details>
