@@ -727,8 +727,102 @@ Yes, I faced a few issues, but nothing that couldn't be resolved.
 **What have you planned for this week?**
 
 This week, I will finish implementing my assigned functional requirements for NearBeats (playlists), which is my last requirement for this sprint
+<br>
 
-# **🔄 Retrospective**
+**✦ Sahian Salome Gutierrez Ossa**
+
+**What work did you complete last week?**
+
+Last week, I updated the data model to reflect the latest changes and improvements in the web app.
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+This week, I have completed all my tasks, so I don’t have any pending work to do.
+
+
+<br>
+
+# **Sprint 4**
+
+## **🌙 Week 14**
+>  🗓 **Date: 20/10/2025**
+<br>
+
+**✦ Sahian Salome Gutierrez Ossa**
+
+**What work did you complete last week?**
+
+Last week, I didn’t have any new tasks assigned, as I had already completed all my previous requirements.
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+This week, I don’t have any tasks scheduled
+
+
+## **🌙 Week 15**
+>  🗓 **Date: 27/10/2025**
+<br>
+
+**✦ Sahian Salome Gutierrez Ossa**
+
+**What work did you complete last week?**
+
+Last week, I didn’t have any new tasks assigned, as I had already completed all my previous requirements.
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+This week, I don’t have any tasks scheduled
+
+
+## **🌙 Week 16**
+>  🗓 **Date: 03/11/2025**
+<br>
+
+**✦ Sahian Salome Gutierrez Ossa**
+
+**What work did you complete last week?**
+
+Last week, I didn’t have any new tasks assigned, as I had already completed all my previous requirements.
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+This week, I plan to update the data model to reflect the latest changes and improvements in the web app
+
+
+## **🌙 Week 17**
+>  🗓 **Date: 10/11/2025**
+<br>
+
+**✦ Sahian Salome Gutierrez Ossa**
+
+**What work did you complete last week?**
+
+Last week, I updated the data model to reflect the latest changes and improvements in the web app.
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+This week, I plan to work on the project documentation and make the necessary updates for Deliverable 4, as well as deploy the web application.
+
+
+
+
+
+
 <br>
 
 # **Sprint 1**
@@ -787,3 +881,22 @@ This week, I will finish implementing my assigned functional requirements for Ne
 - We should stop using merge or other commands without verifying correctly what each one has in its own branches.
 
 <hr>
+
+# **Sprint 3**
+
+## **Restrospective 3**
+> 🗓 **Date: 16/10/2025**
+<br>
+
+**What should we start doing (process improvements)?**
+-We should start assigning small code review tasks to ensure consistency and quality across modules.
+
+
+**What should we continue to do (best practices)?**
+
+-Continue with the  communication and task coordination we’ve maintained throughout the sprints.
+-Keep holding our weekly meetings to track progress and discuss any needed improvements.
+- We should keep working each of us in our own fields.
+- Continue reporting what each of us is doing so that everyone has access to that information.
+
+**What should we stop doing (process problems and bottlenecks)?**
