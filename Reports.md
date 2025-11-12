@@ -765,6 +765,19 @@ No, I haven’t encountered any issues.
 This week, I don’t have any tasks scheduled
 
 
+**✦ Laura Indabur García**
+
+**What work did you complete last week?**
+
+I finished redesigning some requirements that have been in place since the previous sprint.
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+This week, I don’t have any tasks scheduled
+
 ## **🌙 Week 15**
 >  🗓 **Date: 27/10/2025**
 <br>
@@ -783,6 +796,18 @@ No, I haven’t encountered any issues.
 This week, I don’t have any tasks scheduled
 
 
+**✦ Laura Indabur García**
+
+**What work did you complete last week?**
+
+Last week, I didn’t have any new tasks assigned, as I had already completed all my previous requirements.
+
+**Are you facing any problems or issues?**
+
+No, I haven’t encountered any issues.
+
+**What have you planned for this week?**
+This week, I don’t have any tasks scheduled
 ## **🌙 Week 16**
 >  🗓 **Date: 03/11/2025**
 <br>
