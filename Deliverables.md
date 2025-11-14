@@ -722,6 +722,7 @@ The module for managing events associated with artists has been added. This upda
 | User 3: Users may benefit from a search feature to find content faster.                         | Implement a search bar with auto-suggestions and filtering options.            | Yes                                    |
 | User 3: Consider including a dark mode option for user comfort.                                 | Add a toggle to switch between light and dark themes with persistent preference. | No                                 |
 | User 3: Visual indicators of loading progress are missing when searching for or playing music.                                 | Add a spinner or skeleton during content loading. | No                                 |
+| User 3: Improve the page titles and subtitles to make them more noticeable.                                 | Increase the size of the titles on the homepage and make the visual hierarchy between sections clearer. | Yes                                 |
 
 ## ***4. Repository***
 
