@@ -721,6 +721,7 @@ The module for managing events associated with artists has been added. This upda
 | User 2: Users may navigate more comfortably with clearer visual structure on certain pages.    | Improve spacing and add visual hierarchy (titles, sections, spacing).          | Yes                                   |                       
 | User 3: Users may benefit from a search feature to find content faster.                         | Implement a search bar with auto-suggestions and filtering options.            | Yes                                    |
 | User 3: Consider including a dark mode option for user comfort.                                 | Add a toggle to switch between light and dark themes with persistent preference. | No                                 |
+| User 3: Visual indicators of loading progress are missing when searching for or playing music.                                 | Add a spinner or skeleton during content loading. | No                                 |
 
 ## ***4. Repository***
 
