@@ -715,10 +715,12 @@ The module for managing events associated with artists has been added. This upda
 
 | Comment / Observation                                                                 | Possible Improvement Action                                                    | Improvement Implementation (Yes / No) |
 |----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|--------------------------------------|
-|  One user suggested making the website responsive for better viewing on mobile devices.             | Adapt the layout to be fully responsive using CSS media queries.              | No                                  |
-| The same user mentioned that the slogan text on the home page is slightly small.        | Increase the slogan font size to improve visibility and emphasis.        | No                               |
-                               
-
+| User 1: One user suggested making the website responsive for better viewing on mobile devices.             | Adapt the layout to be fully responsive using CSS media queries.              | No                                  |
+| User 1: The same user mentioned that the slogan text on the home page is slightly small.        | Increase the slogan font size to improve visibility and emphasis.        | No                               |
+ |User 2: A welcome tutorial could make it easier for users to explore the main features of the platform. | Add a short interactive onboarding or guided tour that introduces key functions. | No                                   |
+| User 2: Users may navigate more comfortably with clearer visual structure on certain pages.    | Improve spacing and add visual hierarchy (titles, sections, spacing).          | Yes                                   |                       
+| User 3: Users may benefit from a search feature to find content faster.                         | Implement a search bar with auto-suggestions and filtering options.            | Yes                                    |
+| User 3: Consider including a dark mode option for user comfort.                                 | Add a toggle to switch between light and dark themes with persistent preference. | No                                 |
 
 ## ***4. Repository***
 
